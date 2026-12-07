@@ -35,23 +35,33 @@ fn parse_flag(args: &[String], flag: &str) -> Option<String> {
         .map(|w| w[1].clone())
 }
 
+fn default_transport() -> TransportKind {
+    if cfg!(target_os = "linux") {
+        TransportKind::Ble
+    } else {
+        TransportKind::Udp
+    }
+}
+
 fn run_teacher(args: &[String]) -> Result<(), String> {
     let transport = match parse_flag(args, "--transport") {
         Some(val) => TransportKind::parse(&val)?,
-        None => TransportKind::Udp,
+        None => default_transport(),
     };
-    if transport == TransportKind::Ble {
-        ble::ensure_ble_available()?;
-    }
 
     let room_id = parse_flag(args, "--room").ok_or("missing --room")?;
     let secret = parse_flag(args, "--secret").ok_or("missing --secret")?;
-    let bind_addr = parse_flag(args, "--bind").unwrap_or_else(|| "0.0.0.0:41234".to_string());
     let rssi_threshold_dbm: i16 = parse_flag(args, "--rssi")
         .as_deref()
         .unwrap_or("-80")
         .parse()
         .map_err(|_| "invalid --rssi value")?;
+
+    if transport == TransportKind::Ble {
+        return ble::run_ble_teacher(room_id, secret.into_bytes(), rssi_threshold_dbm);
+    }
+
+    let bind_addr = parse_flag(args, "--bind").unwrap_or_else(|| "0.0.0.0:41234".to_string());
 
     let mut manager = SessionManager::new(SessionConfig {
         room_id: room_id.clone(),
@@ -103,15 +113,17 @@ fn run_teacher(args: &[String]) -> Result<(), String> {
 fn run_student(args: &[String]) -> Result<(), String> {
     let transport = match parse_flag(args, "--transport") {
         Some(val) => TransportKind::parse(&val)?,
-        None => TransportKind::Udp,
+        None => default_transport(),
     };
-    if transport == TransportKind::Ble {
-        ble::ensure_ble_available()?;
-    }
 
     let room_id = parse_flag(args, "--room").ok_or("missing --room")?;
     let student_id = parse_flag(args, "--student-id").ok_or("missing --student-id")?;
     let secret = parse_flag(args, "--secret").ok_or("missing --secret")?;
+
+    if transport == TransportKind::Ble {
+        return ble::run_ble_student(room_id, student_id, secret.into_bytes());
+    }
+
     let target = parse_flag(args, "--target").unwrap_or_else(|| "127.0.0.1:41234".to_string());
 
     let now = now_secs();
