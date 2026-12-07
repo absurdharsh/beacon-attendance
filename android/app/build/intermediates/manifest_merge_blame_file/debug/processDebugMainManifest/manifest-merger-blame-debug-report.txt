@@ -1,0 +1,162 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.beamsync.attendance"
+4    android:versionCode="1"
+5    android:versionName="0.1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="26"
+9        android:targetSdkVersion="34" />
+10
+11    <!-- Android 12+ (API 31+) BLE permissions -->
+12    <uses-permission
+12-->/home/beabsurdharsh/repos/beacon-attendance/android/app/src/main/AndroidManifest.xml:5:5-120
+13        android:name="android.permission.BLUETOOTH_SCAN"
+13-->/home/beabsurdharsh/repos/beacon-attendance/android/app/src/main/AndroidManifest.xml:5:22-70
+14        android:usesPermissionFlags="neverForLocation" />
+14-->/home/beabsurdharsh/repos/beacon-attendance/android/app/src/main/AndroidManifest.xml:5:71-117
+15    <uses-permission android:name="android.permission.BLUETOOTH_ADVERTISE" />
+15-->/home/beabsurdharsh/repos/beacon-attendance/android/app/src/main/AndroidManifest.xml:6:5-78
+15-->/home/beabsurdharsh/repos/beacon-attendance/android/app/src/main/AndroidManifest.xml:6:22-75
+16    <uses-permission android:name="android.permission.BLUETOOTH_CONNECT" />
+16-->/home/beabsurdharsh/repos/beacon-attendance/android/app/src/main/AndroidManifest.xml:7:5-76
+16-->/home/beabsurdharsh/repos/beacon-attendance/android/app/src/main/AndroidManifest.xml:7:22-73
+17
+18    <!-- Legacy BLE permissions for Android 8-11 -->
+19    <uses-permission
+19-->/home/beabsurdharsh/repos/beacon-attendance/android/app/src/main/AndroidManifest.xml:10:5-95
+20        android:name="android.permission.BLUETOOTH"
+20-->/home/beabsurdharsh/repos/beacon-attendance/android/app/src/main/AndroidManifest.xml:10:22-65
+21        android:maxSdkVersion="30" />
+21-->/home/beabsurdharsh/repos/beacon-attendance/android/app/src/main/AndroidManifest.xml:10:66-92
+22    <uses-permission
+22-->/home/beabsurdharsh/repos/beacon-attendance/android/app/src/main/AndroidManifest.xml:11:5-101
+23        android:name="android.permission.BLUETOOTH_ADMIN"
+23-->/home/beabsurdharsh/repos/beacon-attendance/android/app/src/main/AndroidManifest.xml:11:22-71
+24        android:maxSdkVersion="30" />
+24-->/home/beabsurdharsh/repos/beacon-attendance/android/app/src/main/AndroidManifest.xml:11:72-98
+25    <uses-permission
+25-->/home/beabsurdharsh/repos/beacon-attendance/android/app/src/main/AndroidManifest.xml:12:5-106
+26        android:name="android.permission.ACCESS_FINE_LOCATION"
+26-->/home/beabsurdharsh/repos/beacon-attendance/android/app/src/main/AndroidManifest.xml:12:22-76
+27        android:maxSdkVersion="30" />
+27-->/home/beabsurdharsh/repos/beacon-attendance/android/app/src/main/AndroidManifest.xml:12:77-103
+28
+29    <uses-feature
+29-->/home/beabsurdharsh/repos/beacon-attendance/android/app/src/main/AndroidManifest.xml:14:5-90
+30        android:name="android.hardware.bluetooth_le"
+30-->/home/beabsurdharsh/repos/beacon-attendance/android/app/src/main/AndroidManifest.xml:14:19-63
+31        android:required="true" />
+31-->/home/beabsurdharsh/repos/beacon-attendance/android/app/src/main/AndroidManifest.xml:14:64-87
+32
+33    <permission
+33-->[androidx.core:core:1.13.1] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/088aa1a1ca1cd0070c01c0385129f693/transformed/core-1.13.1/AndroidManifest.xml:22:5-24:47
+34        android:name="com.beamsync.attendance.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+34-->[androidx.core:core:1.13.1] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/088aa1a1ca1cd0070c01c0385129f693/transformed/core-1.13.1/AndroidManifest.xml:23:9-81
+35        android:protectionLevel="signature" />
+35-->[androidx.core:core:1.13.1] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/088aa1a1ca1cd0070c01c0385129f693/transformed/core-1.13.1/AndroidManifest.xml:24:9-44
+36
+37    <uses-permission android:name="com.beamsync.attendance.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+37-->[androidx.core:core:1.13.1] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/088aa1a1ca1cd0070c01c0385129f693/transformed/core-1.13.1/AndroidManifest.xml:26:5-97
+37-->[androidx.core:core:1.13.1] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/088aa1a1ca1cd0070c01c0385129f693/transformed/core-1.13.1/AndroidManifest.xml:26:22-94
+38
+39    <application
+39-->/home/beabsurdharsh/repos/beacon-attendance/android/app/src/main/AndroidManifest.xml:16:5-29:19
+40        android:allowBackup="true"
+40-->/home/beabsurdharsh/repos/beacon-attendance/android/app/src/main/AndroidManifest.xml:17:9-35
+41        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+41-->[androidx.core:core:1.13.1] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/088aa1a1ca1cd0070c01c0385129f693/transformed/core-1.13.1/AndroidManifest.xml:28:18-86
+42        android:debuggable="true"
+43        android:extractNativeLibs="false"
+44        android:label="BeamSync"
+44-->/home/beabsurdharsh/repos/beacon-attendance/android/app/src/main/AndroidManifest.xml:18:9-33
+45        android:supportsRtl="true"
+45-->/home/beabsurdharsh/repos/beacon-attendance/android/app/src/main/AndroidManifest.xml:19:9-35
+46        android:theme="@android:style/Theme.Material.Light.NoActionBar" >
+46-->/home/beabsurdharsh/repos/beacon-attendance/android/app/src/main/AndroidManifest.xml:20:9-72
+47        <activity
+47-->/home/beabsurdharsh/repos/beacon-attendance/android/app/src/main/AndroidManifest.xml:21:9-28:20
+48            android:name="com.beamsync.attendance.MainActivity"
+48-->/home/beabsurdharsh/repos/beacon-attendance/android/app/src/main/AndroidManifest.xml:22:13-41
+49            android:exported="true" >
+49-->/home/beabsurdharsh/repos/beacon-attendance/android/app/src/main/AndroidManifest.xml:23:13-36
+50            <intent-filter>
+50-->/home/beabsurdharsh/repos/beacon-attendance/android/app/src/main/AndroidManifest.xml:24:13-27:29
+51                <action android:name="android.intent.action.MAIN" />
+51-->/home/beabsurdharsh/repos/beacon-attendance/android/app/src/main/AndroidManifest.xml:25:17-69
+51-->/home/beabsurdharsh/repos/beacon-attendance/android/app/src/main/AndroidManifest.xml:25:25-66
+52
+53                <category android:name="android.intent.category.LAUNCHER" />
+53-->/home/beabsurdharsh/repos/beacon-attendance/android/app/src/main/AndroidManifest.xml:26:17-77
+53-->/home/beabsurdharsh/repos/beacon-attendance/android/app/src/main/AndroidManifest.xml:26:27-74
+54            </intent-filter>
+55        </activity>
+56
+57        <provider
+57-->[androidx.emoji2:emoji2:1.3.0] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/c6056116ed09ea9ee1796987aa7dbfa9/transformed/emoji2-1.3.0/AndroidManifest.xml:24:9-32:20
+58            android:name="androidx.startup.InitializationProvider"
+58-->[androidx.emoji2:emoji2:1.3.0] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/c6056116ed09ea9ee1796987aa7dbfa9/transformed/emoji2-1.3.0/AndroidManifest.xml:25:13-67
+59            android:authorities="com.beamsync.attendance.androidx-startup"
+59-->[androidx.emoji2:emoji2:1.3.0] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/c6056116ed09ea9ee1796987aa7dbfa9/transformed/emoji2-1.3.0/AndroidManifest.xml:26:13-68
+60            android:exported="false" >
+60-->[androidx.emoji2:emoji2:1.3.0] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/c6056116ed09ea9ee1796987aa7dbfa9/transformed/emoji2-1.3.0/AndroidManifest.xml:27:13-37
+61            <meta-data
+61-->[androidx.emoji2:emoji2:1.3.0] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/c6056116ed09ea9ee1796987aa7dbfa9/transformed/emoji2-1.3.0/AndroidManifest.xml:29:13-31:52
+62                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+62-->[androidx.emoji2:emoji2:1.3.0] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/c6056116ed09ea9ee1796987aa7dbfa9/transformed/emoji2-1.3.0/AndroidManifest.xml:30:17-75
+63                android:value="androidx.startup" />
+63-->[androidx.emoji2:emoji2:1.3.0] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/c6056116ed09ea9ee1796987aa7dbfa9/transformed/emoji2-1.3.0/AndroidManifest.xml:31:17-49
+64            <meta-data
+64-->[androidx.lifecycle:lifecycle-process:2.8.3] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/160b9e3e80a1b7472999533576a9571d/transformed/lifecycle-process-2.8.3/AndroidManifest.xml:29:13-31:52
+65                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+65-->[androidx.lifecycle:lifecycle-process:2.8.3] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/160b9e3e80a1b7472999533576a9571d/transformed/lifecycle-process-2.8.3/AndroidManifest.xml:30:17-78
+66                android:value="androidx.startup" />
+66-->[androidx.lifecycle:lifecycle-process:2.8.3] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/160b9e3e80a1b7472999533576a9571d/transformed/lifecycle-process-2.8.3/AndroidManifest.xml:31:17-49
+67            <meta-data
+67-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/fb97754f8a29db9eaf52d41d57a53989/transformed/profileinstaller-1.3.1/AndroidManifest.xml:29:13-31:52
+68                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+68-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/fb97754f8a29db9eaf52d41d57a53989/transformed/profileinstaller-1.3.1/AndroidManifest.xml:30:17-85
+69                android:value="androidx.startup" />
+69-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/fb97754f8a29db9eaf52d41d57a53989/transformed/profileinstaller-1.3.1/AndroidManifest.xml:31:17-49
+70        </provider>
+71
+72        <receiver
+72-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/fb97754f8a29db9eaf52d41d57a53989/transformed/profileinstaller-1.3.1/AndroidManifest.xml:34:9-52:20
+73            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+73-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/fb97754f8a29db9eaf52d41d57a53989/transformed/profileinstaller-1.3.1/AndroidManifest.xml:35:13-76
+74            android:directBootAware="false"
+74-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/fb97754f8a29db9eaf52d41d57a53989/transformed/profileinstaller-1.3.1/AndroidManifest.xml:36:13-44
+75            android:enabled="true"
+75-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/fb97754f8a29db9eaf52d41d57a53989/transformed/profileinstaller-1.3.1/AndroidManifest.xml:37:13-35
+76            android:exported="true"
+76-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/fb97754f8a29db9eaf52d41d57a53989/transformed/profileinstaller-1.3.1/AndroidManifest.xml:38:13-36
+77            android:permission="android.permission.DUMP" >
+77-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/fb97754f8a29db9eaf52d41d57a53989/transformed/profileinstaller-1.3.1/AndroidManifest.xml:39:13-57
+78            <intent-filter>
+78-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/fb97754f8a29db9eaf52d41d57a53989/transformed/profileinstaller-1.3.1/AndroidManifest.xml:40:13-42:29
+79                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+79-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/fb97754f8a29db9eaf52d41d57a53989/transformed/profileinstaller-1.3.1/AndroidManifest.xml:41:17-91
+79-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/fb97754f8a29db9eaf52d41d57a53989/transformed/profileinstaller-1.3.1/AndroidManifest.xml:41:25-88
+80            </intent-filter>
+81            <intent-filter>
+81-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/fb97754f8a29db9eaf52d41d57a53989/transformed/profileinstaller-1.3.1/AndroidManifest.xml:43:13-45:29
+82                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+82-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/fb97754f8a29db9eaf52d41d57a53989/transformed/profileinstaller-1.3.1/AndroidManifest.xml:44:17-85
+82-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/fb97754f8a29db9eaf52d41d57a53989/transformed/profileinstaller-1.3.1/AndroidManifest.xml:44:25-82
+83            </intent-filter>
+84            <intent-filter>
+84-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/fb97754f8a29db9eaf52d41d57a53989/transformed/profileinstaller-1.3.1/AndroidManifest.xml:46:13-48:29
+85                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+85-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/fb97754f8a29db9eaf52d41d57a53989/transformed/profileinstaller-1.3.1/AndroidManifest.xml:47:17-88
+85-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/fb97754f8a29db9eaf52d41d57a53989/transformed/profileinstaller-1.3.1/AndroidManifest.xml:47:25-85
+86            </intent-filter>
+87            <intent-filter>
+87-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/fb97754f8a29db9eaf52d41d57a53989/transformed/profileinstaller-1.3.1/AndroidManifest.xml:49:13-51:29
+88                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+88-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/fb97754f8a29db9eaf52d41d57a53989/transformed/profileinstaller-1.3.1/AndroidManifest.xml:50:17-95
+88-->[androidx.profileinstaller:profileinstaller:1.3.1] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/fb97754f8a29db9eaf52d41d57a53989/transformed/profileinstaller-1.3.1/AndroidManifest.xml:50:25-92
+89            </intent-filter>
+90        </receiver>
+91    </application>
+92
+93</manifest>

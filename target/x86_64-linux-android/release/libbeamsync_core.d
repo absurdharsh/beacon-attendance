@@ -1,0 +1,1 @@
+/home/beabsurdharsh/repos/beacon-attendance/target/x86_64-linux-android/release/libbeamsync_core.a: /home/beabsurdharsh/repos/beacon-attendance/core/src/jni.rs /home/beabsurdharsh/repos/beacon-attendance/core/src/lib.rs /home/beabsurdharsh/repos/beacon-attendance/core/src/session.rs /home/beabsurdharsh/repos/beacon-attendance/core/src/token.rs

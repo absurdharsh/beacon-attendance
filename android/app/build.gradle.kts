@@ -36,6 +36,4 @@ dependencies {
     implementation(platform("androidx.compose:compose-bom:2024.09.03"))
     implementation("androidx.compose.ui:ui")
     implementation("androidx.compose.material3:material3")
-    // Required by UniFFI-generated Kotlin bindings
-    implementation("net.java.dev.jna:jna:5.14.0@aar")
 }
