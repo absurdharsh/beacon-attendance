@@ -1,6 +1,7 @@
 package com.beamsync.attendance.ble
 
 import android.annotation.SuppressLint
+import android.bluetooth.BluetoothDevice
 import android.bluetooth.BluetoothGatt
 import android.bluetooth.BluetoothGattCallback
 import android.bluetooth.BluetoothGattCharacteristic
@@ -34,7 +35,13 @@ class StudentClient(
         override fun onScanResult(callbackType: Int, result: ScanResult) {
             onStatus("Found teacher beacon (RSSI ${result.rssi} dBm), connecting...")
             stopScan()
-            activeGatt = result.device.connectGatt(context, false, gattCallback)
+            activeGatt?.close()
+            activeGatt = result.device.connectGatt(
+                context,
+                false,
+                gattCallback,
+                BluetoothDevice.TRANSPORT_LE,
+            )
         }
 
         override fun onScanFailed(errorCode: Int) {
@@ -44,12 +51,25 @@ class StudentClient(
 
     private val gattCallback = object : BluetoothGattCallback() {
         override fun onConnectionStateChange(gatt: BluetoothGatt, status: Int, newState: Int) {
+            if (status != BluetoothGatt.GATT_SUCCESS && newState == BluetoothProfile.STATE_DISCONNECTED) {
+                onStatus("BLE connection failed (status $status)")
+                gatt.close()
+                activeGatt = null
+                return
+            }
             if (newState == BluetoothProfile.STATE_CONNECTED) {
-                gatt.discoverServices()
+                // Negotiate >23B MTU so 30-50B signed tokens fit in a single GATT write.
+                if (!gatt.requestMtu(247)) {
+                    gatt.discoverServices()
+                }
             } else if (newState == BluetoothProfile.STATE_DISCONNECTED) {
                 gatt.close()
                 activeGatt = null
             }
+        }
+
+        override fun onMtuChanged(gatt: BluetoothGatt, mtu: Int, status: Int) {
+            gatt.discoverServices()
         }
 
         override fun onServicesDiscovered(gatt: BluetoothGatt, status: Int) {

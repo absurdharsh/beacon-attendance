@@ -113,7 +113,7 @@ MERGED from [androidx.startup:startup-runtime:1.1.1] /home/beabsurdharsh/.gradle
 	android:supportsRtl
 		ADDED from /home/beabsurdharsh/repos/beacon-attendance/android/app/src/main/AndroidManifest.xml:19:9-35
 	android:label
-		ADDED from /home/beabsurdharsh/repos/beacon-attendance/android/app/src/main/AndroidManifest.xml:18:9-33
+		ADDED from /home/beabsurdharsh/repos/beacon-attendance/android/app/src/main/AndroidManifest.xml:18:9-37
 	android:allowBackup
 		ADDED from /home/beabsurdharsh/repos/beacon-attendance/android/app/src/main/AndroidManifest.xml:17:9-35
 	android:theme

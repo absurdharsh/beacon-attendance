@@ -86,6 +86,10 @@ class TeacherBeacon(
         }
 
         advertiser = adapter.bluetoothLeAdvertiser
+        if (advertiser == null) {
+            onStatus("BLE peripheral advertising not supported or Bluetooth is off")
+            return
+        }
         val settings = AdvertiseSettings.Builder()
             .setAdvertiseMode(AdvertiseSettings.ADVERTISE_MODE_LOW_LATENCY)
             .setTxPowerLevel(AdvertiseSettings.ADVERTISE_TX_POWER_HIGH)

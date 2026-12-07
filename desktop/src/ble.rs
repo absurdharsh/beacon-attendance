@@ -106,7 +106,7 @@ pub fn run_ble_teacher(
             advertisement_type: AdvType::Peripheral,
             service_uuids: [service_uuid].into_iter().collect(),
             discoverable: Some(true),
-            local_name: Some("BeamSync".to_string()),
+            local_name: Some("AttendBeacon".to_string()),
             ..Default::default()
         };
 
@@ -116,7 +116,7 @@ pub fn run_ble_teacher(
             .map_err(|e| format!("start BLE advertisement: {e}"))?;
 
         println!(
-            "[BeamSync Teacher BLE] Advertising room '{room_id}' on {} ({}) — press Ctrl+C to stop",
+            "[AttendBeacon Teacher BLE] Advertising room '{room_id}' on {} ({}) — press Ctrl+C to stop",
             adapter.name(),
             SERVICE_UUID
         );
@@ -132,7 +132,7 @@ pub fn run_ble_teacher(
         loop {
             tokio::select! {
                 _ = tokio::signal::ctrl_c() => {
-                    println!("\n[BeamSync Teacher BLE] Stopping beacon. Total checked in: {}", manager.count());
+                    println!("\n[AttendBeacon Teacher BLE] Stopping beacon. Total checked in: {}", manager.count());
                     break;
                 }
                 Some((packet, addr)) = rx.recv() => {
@@ -191,9 +191,9 @@ pub fn run_ble_student(room_id: String, student_id: String, secret: Vec<u8>) -> 
             .await
             .map_err(|e| format!("power on adapter: {e}"))?;
 
-        println!("[BeamSync Student BLE] Scanning for teacher beacon ({SERVICE_UUID})...");
+        println!("[AttendBeacon Student BLE] Scanning for teacher beacon ({SERVICE_UUID})...");
         let mut events = adapter
-            .discover_devices()
+            .discover_devices_with_changes()
             .await
             .map_err(|e| format!("discover devices: {e}"))?;
 
@@ -203,7 +203,7 @@ pub fn run_ble_student(room_id: String, student_id: String, secret: Vec<u8>) -> 
         loop {
             tokio::select! {
                 _ = &mut timeout => {
-                    return Err("timed out after 20s waiting for a BeamSync teacher beacon".to_string());
+                    return Err("timed out after 20s waiting for an AttendBeacon teacher beacon".to_string());
                 }
                 maybe_ev = events.next() => {
                     let Some(ev) = maybe_ev else {
@@ -218,7 +218,7 @@ pub fn run_ble_student(room_id: String, student_id: String, secret: Vec<u8>) -> 
                         if !uuids.contains(&service_uuid) {
                             continue;
                         }
-                        println!("[BeamSync Student BLE] Found beacon at {addr}, connecting...");
+                        println!("[AttendBeacon Student BLE] Found beacon at {addr}, connecting...");
                         if !device.is_connected().await.unwrap_or(false) {
                             device.connect().await.map_err(|e| format!("connect {addr}: {e}"))?;
                         }
@@ -229,14 +229,14 @@ pub fn run_ble_student(room_id: String, student_id: String, secret: Vec<u8>) -> 
                             for ch in svc.characteristics().await.map_err(|e| format!("chars: {e}"))? {
                                 if ch.uuid().await.ok() == Some(token_char_uuid) {
                                     ch.write(&packet).await.map_err(|e| format!("write token: {e}"))?;
-                                    println!("[BeamSync Student BLE] Attendance token delivered for '{student_id}'!");
+                                    println!("[AttendBeacon Student BLE] Attendance token delivered for '{student_id}'!");
                                     let _ = device.disconnect().await;
                                     return Ok(());
                                 }
                             }
                         }
                         let _ = device.disconnect().await;
-                        return Err("beacon did not expose BeamSync token characteristic".to_string());
+                        return Err("beacon did not expose AttendBeacon token characteristic".to_string());
                     }
                 }
             }

@@ -15,7 +15,7 @@
 
     <application
         android:allowBackup="true"
-        android:label="BeamSync"
+        android:label="AttendBeacon"
         android:supportsRtl="true"
         android:theme="@android:style/Theme.Material.Light.NoActionBar">
         <activity

@@ -68,8 +68,8 @@
 41-->[androidx.core:core:1.13.1] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/088aa1a1ca1cd0070c01c0385129f693/transformed/core-1.13.1/AndroidManifest.xml:28:18-86
 42        android:debuggable="true"
 43        android:extractNativeLibs="false"
-44        android:label="BeamSync"
-44-->/home/beabsurdharsh/repos/beacon-attendance/android/app/src/main/AndroidManifest.xml:18:9-33
+44        android:label="AttendBeacon"
+44-->/home/beabsurdharsh/repos/beacon-attendance/android/app/src/main/AndroidManifest.xml:18:9-37
 45        android:supportsRtl="true"
 45-->/home/beabsurdharsh/repos/beacon-attendance/android/app/src/main/AndroidManifest.xml:19:9-35
 46        android:theme="@android:style/Theme.Material.Light.NoActionBar" >

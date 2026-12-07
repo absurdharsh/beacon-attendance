@@ -22,7 +22,7 @@ fn now_secs() -> u64 {
 
 fn print_usage() {
     eprintln!(
-        "BeamSync Desktop Runner\n\n\
+        "AttendBeacon Desktop Runner\n\n\
          USAGE:\n  \
            beamsync teacher --room <ROOM> --secret <SECRET> [--transport udp|ble] [--bind <ADDR>] [--rssi <DBM>]\n  \
            beamsync student --room <ROOM> --student-id <ID> --secret <SECRET> [--transport udp|ble] [--target <ADDR>]\n"
@@ -72,7 +72,7 @@ fn run_teacher(args: &[String]) -> Result<(), String> {
     });
 
     let socket = UdpSocket::bind(&bind_addr).map_err(|e| format!("bind {bind_addr}: {e}"))?;
-    println!("[BeamSync Teacher] Room '{room_id}' listening on {bind_addr} (RSSI >= {rssi_threshold_dbm} dBm)");
+    println!("[AttendBeacon Teacher] Room '{room_id}' listening on {bind_addr} (RSSI >= {rssi_threshold_dbm} dBm)");
 
     let mut buf = [0u8; 512];
     loop {
@@ -137,7 +137,7 @@ fn run_student(args: &[String]) -> Result<(), String> {
         .map_err(|e| format!("send to {target}: {e}"))?;
 
     println!(
-        "[BeamSync Student] Sent {}B attendance token for '{student_id}' to room '{room_id}' ({target})",
+        "[AttendBeacon Student] Sent {}B attendance token for '{student_id}' to room '{room_id}' ({target})",
         packet.len()
     );
     Ok(())

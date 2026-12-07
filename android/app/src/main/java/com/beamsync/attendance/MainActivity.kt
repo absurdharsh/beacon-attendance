@@ -151,7 +151,7 @@ fun BeamSyncScreen() {
         verticalArrangement = Arrangement.spacedBy(12.dp),
     ) {
         Text(
-            text = "BeamSync",
+            text = "AttendBeacon",
             style = MaterialTheme.typography.headlineMedium,
             fontWeight = FontWeight.Bold,
         )

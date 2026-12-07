@@ -14,5 +14,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "BeamSync"
+rootProject.name = "AttendBeacon"
 include(":app")
