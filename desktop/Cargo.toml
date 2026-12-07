@@ -1,0 +1,12 @@
+[package]
+name = "beamsync-desktop"
+version = "0.1.0"
+edition = "2021"
+description = "Laptop runner for BeamSync (teacher beacon or student client)"
+
+[[bin]]
+name = "beamsync"
+path = "src/main.rs"
+
+[dependencies]
+beamsync-core = { path = "../core" }

@@ -1,0 +1,9 @@
+[package]
+name = "beamsync-core"
+version = "0.1.0"
+edition = "2021"
+description = "Shared attendance session, peer hash map, and BLE token engine for BeamSync"
+
+[lib]
+name = "beamsync_core"
+crate-type = ["rlib", "cdylib", "staticlib"]
