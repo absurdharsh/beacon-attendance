@@ -17,7 +17,10 @@ INJECTED from /home/beabsurdharsh/repos/beacon-attendance/android/app/src/main/A
 INJECTED from /home/beabsurdharsh/repos/beacon-attendance/android/app/src/main/AndroidManifest.xml:2:1-41:12
 MERGED from [com.google.mlkit:text-recognition:16.0.1] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/68e1cc737526f6ff3c6bf38914942701/transformed/text-recognition-16.0.1/AndroidManifest.xml:2:1-7:12
 MERGED from [com.google.android.gms:play-services-mlkit-text-recognition:19.0.1] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/2861d9d45b14efabd6ab00df70c54d56/transformed/play-services-mlkit-text-recognition-19.0.1/AndroidManifest.xml:2:1-8:12
+MERGED from [com.google.mlkit:barcode-scanning:17.3.0] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/93f8eb9c63211f812442a30829007e90/transformed/barcode-scanning-17.3.0/AndroidManifest.xml:2:1-7:12
 MERGED from [com.google.mlkit:text-recognition-bundled-common:17.0.0] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/0420e12b12d38240ad6fe510c13197d6/transformed/text-recognition-bundled-common-17.0.0/AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.android.gms:play-services-mlkit-barcode-scanning:18.3.1] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/f6046d3d20ca18450d508d7d38e051d4/transformed/play-services-mlkit-barcode-scanning-18.3.1/AndroidManifest.xml:2:1-18:12
+MERGED from [com.google.mlkit:barcode-scanning-common:17.0.0] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/04d25c7b0d61845b5098021b170051b6/transformed/barcode-scanning-common-17.0.0/AndroidManifest.xml:2:1-7:12
 MERGED from [com.google.android.gms:play-services-mlkit-text-recognition-common:19.1.0] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/dceb5ee34badda8920de839f0de36077/transformed/play-services-mlkit-text-recognition-common-19.1.0/AndroidManifest.xml:2:1-18:12
 MERGED from [com.google.mlkit:vision-common:17.3.0] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/a789747590e78a14b0966ee53b13d35f/transformed/vision-common-17.3.0/AndroidManifest.xml:2:1-18:12
 MERGED from [com.google.mlkit:common:18.11.0] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/a7f665353d1023ab460addd4a7ad2be8/transformed/common-18.11.0/AndroidManifest.xml:2:1-26:12
@@ -81,11 +84,11 @@ MERGED from [com.google.android.datatransport:transport-runtime:2.2.6] /home/bea
 MERGED from [com.google.android.datatransport:transport-api:2.2.1] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/4ad160bb2187d8b1f58fe1f63fd7369e/transformed/transport-api-2.2.1/AndroidManifest.xml:15:1-22:12
 MERGED from [com.google.firebase:firebase-components:16.1.0] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/2114f2aa9129473df748304ef4525e03/transformed/firebase-components-16.1.0/AndroidManifest.xml:15:1-23:12
 MERGED from [com.google.firebase:firebase-encoders-json:17.1.0] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/51c15dcb56f2df0bbaaf9dfc98d48aa5/transformed/firebase-encoders-json-17.1.0/AndroidManifest.xml:15:1-23:12
+MERGED from [androidx.exifinterface:exifinterface:1.0.0] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/5bcc1b10a4e87809dc66e1af52f02d69/transformed/exifinterface-1.0.0/AndroidManifest.xml:17:1-22:12
 MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/fb97754f8a29db9eaf52d41d57a53989/transformed/profileinstaller-1.3.1/AndroidManifest.xml:17:1-55:12
 MERGED from [androidx.startup:startup-runtime:1.1.1] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/d13c52dbd0f66878c7cef2f580db9eff/transformed/startup-runtime-1.1.1/AndroidManifest.xml:17:1-33:12
 MERGED from [androidx.tracing:tracing:1.0.0] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/092a5fa663d62010c70946d3a28587ad/transformed/tracing-1.0.0/AndroidManifest.xml:17:1-24:12
 MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/164818e2c7d04cf6580e99f1d95963ed/transformed/cursoradapter-1.0.0/AndroidManifest.xml:17:1-22:12
-MERGED from [androidx.exifinterface:exifinterface:1.0.0] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/5bcc1b10a4e87809dc66e1af52f02d69/transformed/exifinterface-1.0.0/AndroidManifest.xml:17:1-22:12
 MERGED from [androidx.arch.core:core-runtime:2.2.0] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/66cd15e3c1d12b98b0f5c4e0be118592/transformed/core-runtime-2.2.0/AndroidManifest.xml:17:1-22:12
 MERGED from [com.google.android.odml:image:1.0.0-beta1] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/9d4bd7e4b25e55200443123ca7883ee4/transformed/image-1.0.0-beta1/AndroidManifest.xml:2:1-9:12
 	package
@@ -147,6 +150,8 @@ ADDED from /home/beabsurdharsh/repos/beacon-attendance/android/app/src/main/Andr
 application
 ADDED from /home/beabsurdharsh/repos/beacon-attendance/android/app/src/main/AndroidManifest.xml:18:5-40:19
 INJECTED from /home/beabsurdharsh/repos/beacon-attendance/android/app/src/main/AndroidManifest.xml:18:5-40:19
+MERGED from [com.google.android.gms:play-services-mlkit-barcode-scanning:18.3.1] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/f6046d3d20ca18450d508d7d38e051d4/transformed/play-services-mlkit-barcode-scanning-18.3.1/AndroidManifest.xml:8:5-16:19
+MERGED from [com.google.android.gms:play-services-mlkit-barcode-scanning:18.3.1] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/f6046d3d20ca18450d508d7d38e051d4/transformed/play-services-mlkit-barcode-scanning-18.3.1/AndroidManifest.xml:8:5-16:19
 MERGED from [com.google.android.gms:play-services-mlkit-text-recognition-common:19.1.0] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/dceb5ee34badda8920de839f0de36077/transformed/play-services-mlkit-text-recognition-common-19.1.0/AndroidManifest.xml:8:5-16:19
 MERGED from [com.google.android.gms:play-services-mlkit-text-recognition-common:19.1.0] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/dceb5ee34badda8920de839f0de36077/transformed/play-services-mlkit-text-recognition-common-19.1.0/AndroidManifest.xml:8:5-16:19
 MERGED from [com.google.mlkit:vision-common:17.3.0] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/a789747590e78a14b0966ee53b13d35f/transformed/vision-common-17.3.0/AndroidManifest.xml:8:5-16:19
@@ -219,8 +224,14 @@ MERGED from [com.google.mlkit:text-recognition:16.0.1] /home/beabsurdharsh/.grad
 MERGED from [com.google.mlkit:text-recognition:16.0.1] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/68e1cc737526f6ff3c6bf38914942701/transformed/text-recognition-16.0.1/AndroidManifest.xml:5:5-44
 MERGED from [com.google.android.gms:play-services-mlkit-text-recognition:19.0.1] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/2861d9d45b14efabd6ab00df70c54d56/transformed/play-services-mlkit-text-recognition-19.0.1/AndroidManifest.xml:6:5-44
 MERGED from [com.google.android.gms:play-services-mlkit-text-recognition:19.0.1] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/2861d9d45b14efabd6ab00df70c54d56/transformed/play-services-mlkit-text-recognition-19.0.1/AndroidManifest.xml:6:5-44
+MERGED from [com.google.mlkit:barcode-scanning:17.3.0] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/93f8eb9c63211f812442a30829007e90/transformed/barcode-scanning-17.3.0/AndroidManifest.xml:5:5-44
+MERGED from [com.google.mlkit:barcode-scanning:17.3.0] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/93f8eb9c63211f812442a30829007e90/transformed/barcode-scanning-17.3.0/AndroidManifest.xml:5:5-44
 MERGED from [com.google.mlkit:text-recognition-bundled-common:17.0.0] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/0420e12b12d38240ad6fe510c13197d6/transformed/text-recognition-bundled-common-17.0.0/AndroidManifest.xml:5:5-44
 MERGED from [com.google.mlkit:text-recognition-bundled-common:17.0.0] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/0420e12b12d38240ad6fe510c13197d6/transformed/text-recognition-bundled-common-17.0.0/AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-mlkit-barcode-scanning:18.3.1] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/f6046d3d20ca18450d508d7d38e051d4/transformed/play-services-mlkit-barcode-scanning-18.3.1/AndroidManifest.xml:6:5-44
+MERGED from [com.google.android.gms:play-services-mlkit-barcode-scanning:18.3.1] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/f6046d3d20ca18450d508d7d38e051d4/transformed/play-services-mlkit-barcode-scanning-18.3.1/AndroidManifest.xml:6:5-44
+MERGED from [com.google.mlkit:barcode-scanning-common:17.0.0] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/04d25c7b0d61845b5098021b170051b6/transformed/barcode-scanning-common-17.0.0/AndroidManifest.xml:5:5-44
+MERGED from [com.google.mlkit:barcode-scanning-common:17.0.0] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/04d25c7b0d61845b5098021b170051b6/transformed/barcode-scanning-common-17.0.0/AndroidManifest.xml:5:5-44
 MERGED from [com.google.android.gms:play-services-mlkit-text-recognition-common:19.1.0] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/dceb5ee34badda8920de839f0de36077/transformed/play-services-mlkit-text-recognition-common-19.1.0/AndroidManifest.xml:6:5-44
 MERGED from [com.google.android.gms:play-services-mlkit-text-recognition-common:19.1.0] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/dceb5ee34badda8920de839f0de36077/transformed/play-services-mlkit-text-recognition-common-19.1.0/AndroidManifest.xml:6:5-44
 MERGED from [com.google.mlkit:vision-common:17.3.0] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/a789747590e78a14b0966ee53b13d35f/transformed/vision-common-17.3.0/AndroidManifest.xml:6:5-44
@@ -347,6 +358,8 @@ MERGED from [com.google.firebase:firebase-components:16.1.0] /home/beabsurdharsh
 MERGED from [com.google.firebase:firebase-components:16.1.0] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/2114f2aa9129473df748304ef4525e03/transformed/firebase-components-16.1.0/AndroidManifest.xml:19:5-21:41
 MERGED from [com.google.firebase:firebase-encoders-json:17.1.0] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/51c15dcb56f2df0bbaaf9dfc98d48aa5/transformed/firebase-encoders-json-17.1.0/AndroidManifest.xml:19:5-21:41
 MERGED from [com.google.firebase:firebase-encoders-json:17.1.0] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/51c15dcb56f2df0bbaaf9dfc98d48aa5/transformed/firebase-encoders-json-17.1.0/AndroidManifest.xml:19:5-21:41
+MERGED from [androidx.exifinterface:exifinterface:1.0.0] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/5bcc1b10a4e87809dc66e1af52f02d69/transformed/exifinterface-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.exifinterface:exifinterface:1.0.0] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/5bcc1b10a4e87809dc66e1af52f02d69/transformed/exifinterface-1.0.0/AndroidManifest.xml:20:5-44
 MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/fb97754f8a29db9eaf52d41d57a53989/transformed/profileinstaller-1.3.1/AndroidManifest.xml:21:5-44
 MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/fb97754f8a29db9eaf52d41d57a53989/transformed/profileinstaller-1.3.1/AndroidManifest.xml:21:5-44
 MERGED from [androidx.startup:startup-runtime:1.1.1] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/d13c52dbd0f66878c7cef2f580db9eff/transformed/startup-runtime-1.1.1/AndroidManifest.xml:21:5-23:41
@@ -355,8 +368,6 @@ MERGED from [androidx.tracing:tracing:1.0.0] /home/beabsurdharsh/.gradle/caches/
 MERGED from [androidx.tracing:tracing:1.0.0] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/092a5fa663d62010c70946d3a28587ad/transformed/tracing-1.0.0/AndroidManifest.xml:20:5-22:41
 MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/164818e2c7d04cf6580e99f1d95963ed/transformed/cursoradapter-1.0.0/AndroidManifest.xml:20:5-44
 MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/164818e2c7d04cf6580e99f1d95963ed/transformed/cursoradapter-1.0.0/AndroidManifest.xml:20:5-44
-MERGED from [androidx.exifinterface:exifinterface:1.0.0] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/5bcc1b10a4e87809dc66e1af52f02d69/transformed/exifinterface-1.0.0/AndroidManifest.xml:20:5-44
-MERGED from [androidx.exifinterface:exifinterface:1.0.0] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/5bcc1b10a4e87809dc66e1af52f02d69/transformed/exifinterface-1.0.0/AndroidManifest.xml:20:5-44
 MERGED from [androidx.arch.core:core-runtime:2.2.0] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/66cd15e3c1d12b98b0f5c4e0be118592/transformed/core-runtime-2.2.0/AndroidManifest.xml:20:5-44
 MERGED from [androidx.arch.core:core-runtime:2.2.0] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/66cd15e3c1d12b98b0f5c4e0be118592/transformed/core-runtime-2.2.0/AndroidManifest.xml:20:5-44
 MERGED from [com.google.android.odml:image:1.0.0-beta1] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/9d4bd7e4b25e55200443123ca7883ee4/transformed/image-1.0.0-beta1/AndroidManifest.xml:5:5-44
@@ -366,19 +377,27 @@ MERGED from [com.google.android.odml:image:1.0.0-beta1] /home/beabsurdharsh/.gra
 	android:minSdkVersion
 		INJECTED from /home/beabsurdharsh/repos/beacon-attendance/android/app/src/main/AndroidManifest.xml
 service#com.google.mlkit.common.internal.MlKitComponentDiscoveryService
-ADDED from [com.google.android.gms:play-services-mlkit-text-recognition-common:19.1.0] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/dceb5ee34badda8920de839f0de36077/transformed/play-services-mlkit-text-recognition-common-19.1.0/AndroidManifest.xml:9:9-15:19
+ADDED from [com.google.android.gms:play-services-mlkit-barcode-scanning:18.3.1] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/f6046d3d20ca18450d508d7d38e051d4/transformed/play-services-mlkit-barcode-scanning-18.3.1/AndroidManifest.xml:9:9-15:19
+MERGED from [com.google.android.gms:play-services-mlkit-text-recognition-common:19.1.0] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/dceb5ee34badda8920de839f0de36077/transformed/play-services-mlkit-text-recognition-common-19.1.0/AndroidManifest.xml:9:9-15:19
+MERGED from [com.google.android.gms:play-services-mlkit-text-recognition-common:19.1.0] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/dceb5ee34badda8920de839f0de36077/transformed/play-services-mlkit-text-recognition-common-19.1.0/AndroidManifest.xml:9:9-15:19
 MERGED from [com.google.mlkit:vision-common:17.3.0] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/a789747590e78a14b0966ee53b13d35f/transformed/vision-common-17.3.0/AndroidManifest.xml:9:9-15:19
 MERGED from [com.google.mlkit:vision-common:17.3.0] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/a789747590e78a14b0966ee53b13d35f/transformed/vision-common-17.3.0/AndroidManifest.xml:9:9-15:19
 MERGED from [com.google.mlkit:common:18.11.0] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/a7f665353d1023ab460addd4a7ad2be8/transformed/common-18.11.0/AndroidManifest.xml:15:9-23:19
 MERGED from [com.google.mlkit:common:18.11.0] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/a7f665353d1023ab460addd4a7ad2be8/transformed/common-18.11.0/AndroidManifest.xml:15:9-23:19
 	android:exported
-		ADDED from [com.google.android.gms:play-services-mlkit-text-recognition-common:19.1.0] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/dceb5ee34badda8920de839f0de36077/transformed/play-services-mlkit-text-recognition-common-19.1.0/AndroidManifest.xml:11:13-37
+		ADDED from [com.google.android.gms:play-services-mlkit-barcode-scanning:18.3.1] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/f6046d3d20ca18450d508d7d38e051d4/transformed/play-services-mlkit-barcode-scanning-18.3.1/AndroidManifest.xml:11:13-37
 	tools:targetApi
 		ADDED from [com.google.mlkit:common:18.11.0] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/a7f665353d1023ab460addd4a7ad2be8/transformed/common-18.11.0/AndroidManifest.xml:19:13-32
 	android:directBootAware
 		ADDED from [com.google.mlkit:common:18.11.0] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/a7f665353d1023ab460addd4a7ad2be8/transformed/common-18.11.0/AndroidManifest.xml:17:13-43
 	android:name
-		ADDED from [com.google.android.gms:play-services-mlkit-text-recognition-common:19.1.0] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/dceb5ee34badda8920de839f0de36077/transformed/play-services-mlkit-text-recognition-common-19.1.0/AndroidManifest.xml:10:13-91
+		ADDED from [com.google.android.gms:play-services-mlkit-barcode-scanning:18.3.1] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/f6046d3d20ca18450d508d7d38e051d4/transformed/play-services-mlkit-barcode-scanning-18.3.1/AndroidManifest.xml:10:13-91
+meta-data#com.google.firebase.components:com.google.mlkit.vision.barcode.internal.BarcodeRegistrar
+ADDED from [com.google.android.gms:play-services-mlkit-barcode-scanning:18.3.1] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/f6046d3d20ca18450d508d7d38e051d4/transformed/play-services-mlkit-barcode-scanning-18.3.1/AndroidManifest.xml:12:13-14:85
+	android:value
+		ADDED from [com.google.android.gms:play-services-mlkit-barcode-scanning:18.3.1] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/f6046d3d20ca18450d508d7d38e051d4/transformed/play-services-mlkit-barcode-scanning-18.3.1/AndroidManifest.xml:14:17-82
+	android:name
+		ADDED from [com.google.android.gms:play-services-mlkit-barcode-scanning:18.3.1] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/f6046d3d20ca18450d508d7d38e051d4/transformed/play-services-mlkit-barcode-scanning-18.3.1/AndroidManifest.xml:13:17-120
 meta-data#com.google.firebase.components:com.google.mlkit.vision.text.internal.TextRegistrar
 ADDED from [com.google.android.gms:play-services-mlkit-text-recognition-common:19.1.0] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/dceb5ee34badda8920de839f0de36077/transformed/play-services-mlkit-text-recognition-common-19.1.0/AndroidManifest.xml:12:13-14:85
 	android:value

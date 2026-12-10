@@ -9,6 +9,7 @@ import android.graphics.pdf.PdfRenderer
 import android.net.Uri
 import android.os.Build
 import com.google.android.gms.tasks.Tasks
+import com.google.mlkit.vision.barcode.BarcodeScanning
 import com.google.mlkit.vision.common.InputImage
 import com.google.mlkit.vision.text.TextRecognition
 import com.google.mlkit.vision.text.latin.TextRecognizerOptions
@@ -18,6 +19,8 @@ import java.util.concurrent.TimeUnit
 
 object IdErpExtractor {
     private val ERP_REGEX = Regex("""\b\d{4}[A-Z]{2,4}\d{3}\b""")
+    private val FUZZY_ERP_REGEX = Regex("""[0-9OILSBZ]{4}[A-Z01582]{2,4}[0-9OILSBZ]{3}""")
+    private val ROLL_LINE_HINTS = listOf("ROLL", "ADM", "ERP")
     private const val MAX_PDF_PAGES = 5
     private const val MAX_IMAGE_DIM = 2048
     private const val OCR_TIMEOUT_SECONDS = 15L
@@ -32,35 +35,113 @@ object IdErpExtractor {
                 if (isPdf) {
                     extractFromPdfUri(context, uri).getOrThrow()
                 } else {
-                    val bitmap = decodeBitmapFromUri(context, uri)
-                        ?: throw IllegalArgumentException("Unable to decode image from URI.")
-                    try {
-                        extractErpFromBitmap(bitmap).getOrThrow()
-                    } finally {
-                        bitmap.recycle()
+                    val fileImage = InputImage.fromFilePath(context, uri)
+                    extractErpFromInputImage(fileImage).getOrElse {
+                        val bitmap = decodeBitmapFromUri(context, uri)
+                            ?: throw IllegalArgumentException("Unable to decode image from URI.")
+                        try {
+                            extractErpFromBitmap(bitmap).getOrThrow()
+                        } finally {
+                            bitmap.recycle()
+                        }
                     }
                 }
             }
         }
 
-    fun extractErpFromBitmap(bitmap: Bitmap): Result<String> = runCatching {
+    fun extractErpFromBitmap(bitmap: Bitmap): Result<String> =
+        extractErpFromInputImage(InputImage.fromBitmap(bitmap, 0))
+
+    private fun extractErpFromInputImage(image: InputImage): Result<String> = runCatching {
+        // 1. Try ID card barcode first (exact, no OCR character confusion).
+        tryBarcodeScan(image)?.let { return@runCatching it }
+
+        // 2. Fall back to ML Kit Text Recognition with line & OCR-typo normalization.
         val recognizer = TextRecognition.getClient(TextRecognizerOptions.DEFAULT_OPTIONS)
         try {
-            val image = InputImage.fromBitmap(bitmap, 0)
             val visionText = Tasks.await(
                 recognizer.process(image),
                 OCR_TIMEOUT_SECONDS,
                 TimeUnit.SECONDS
             )
-            val rawText = visionText.text
-            val match = ERP_REGEX.find(rawText)?.value
-                ?: ERP_REGEX.find(rawText.uppercase())?.value
-            match ?: throw NoSuchElementException(
-                "No valid ERP ID (e.g. 0261ITExxx) found in the provided document."
-            )
+            findErpInText(visionText.text)
+                ?: throw NoSuchElementException(
+                    "No valid ERP ID (e.g. 0261ITExxx) found in the provided document."
+                )
         } finally {
             recognizer.close()
         }
+    }
+
+    private fun tryBarcodeScan(image: InputImage): String? {
+        val scanner = BarcodeScanning.getClient()
+        return try {
+            val barcodes = Tasks.await(
+                scanner.process(image),
+                OCR_TIMEOUT_SECONDS,
+                TimeUnit.SECONDS
+            )
+            for (barcode in barcodes) {
+                val raw = barcode.rawValue ?: continue
+                findErpInText(raw)?.let { return it }
+            }
+            null
+        } catch (_: Exception) {
+            null
+        } finally {
+            scanner.close()
+        }
+    }
+
+    internal fun findErpInText(rawText: String): String? {
+        val lines = rawText.lines()
+        val prioritized = lines.filter { line ->
+            val upper = line.uppercase()
+            ROLL_LINE_HINTS.any { upper.contains(it) }
+        }
+
+        // Check lines mentioning Roll/Adm/ERP first, then all lines, then full text.
+        for (line in prioritized + lines + listOf(rawText)) {
+            val upper = line.uppercase()
+            ERP_REGEX.find(upper)?.value?.let { return it }
+
+            val compact = upper.replace(" ", "")
+            ERP_REGEX.find(compact)?.value?.let { return it }
+
+            for (token in FUZZY_ERP_REGEX.findAll(compact)) {
+                normalizeErpCandidate(token.value)?.let { return it }
+            }
+        }
+        return null
+    }
+
+    private fun normalizeErpCandidate(raw: String): String? {
+        if (raw.length !in 9..11) return null
+        val prefix = raw.substring(0, 4).map { toDigit(it) ?: return null }.joinToString("")
+        val suffix = raw.substring(raw.length - 3).map { toDigit(it) ?: return null }.joinToString("")
+        val branch = raw.substring(4, raw.length - 3).map { toBranchLetter(it) ?: return null }.joinToString("")
+        val candidate = "$prefix$branch$suffix"
+        return if (ERP_REGEX.matches(candidate)) candidate else null
+    }
+
+    private fun toDigit(c: Char): Char? = when (c) {
+        in '0'..'9' -> c
+        'O', 'Q', 'D' -> '0'
+        'I', 'L' -> '1'
+        'Z' -> '2'
+        'S' -> '5'
+        'B' -> '8'
+        else -> null
+    }
+
+    private fun toBranchLetter(c: Char): Char? = when (c) {
+        in 'A'..'Z' -> c
+        '0' -> 'O'
+        '1' -> 'I'
+        '2' -> 'Z'
+        '5' -> 'S'
+        '8' -> 'B'
+        else -> null
     }
 
     private fun extractFromPdfUri(context: Context, uri: Uri): Result<String> = runCatching {
