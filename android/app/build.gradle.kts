@@ -36,4 +36,6 @@ dependencies {
     implementation(platform("androidx.compose:compose-bom:2024.09.03"))
     implementation("androidx.compose.ui:ui")
     implementation("androidx.compose.material3:material3")
+    implementation("androidx.security:security-crypto:1.1.0-alpha06")
+    implementation("com.google.mlkit:text-recognition:16.0.1")
 }

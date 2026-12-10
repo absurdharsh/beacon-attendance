@@ -10,6 +10,30 @@ use beamsync_core::{CheckInResult, SessionConfig, SessionManager, TokenCodec};
 pub const SERVICE_UUID: &str = "7e570001-b3a0-4e9b-9c12-beaa00000001";
 pub const TOKEN_CHAR_UUID: &str = "7e570002-b3a0-4e9b-9c12-beaa00000002";
 
+/// Derives a stable 8-byte desktop device identifier from machine-id or host/user env vars.
+pub fn desktop_device_id() -> [u8; 8] {
+    let seed = std::fs::read_to_string("/etc/machine-id")
+        .ok()
+        .map(|s| s.trim().to_string())
+        .filter(|s| !s.is_empty())
+        .unwrap_or_else(|| {
+            let host = std::env::var("HOSTNAME")
+                .or_else(|_| std::env::var("COMPUTERNAME"))
+                .unwrap_or_default();
+            let user = std::env::var("USER")
+                .or_else(|_| std::env::var("USERNAME"))
+                .unwrap_or_default();
+            format!("{host}:{user}:beamsync-desktop")
+        });
+
+    let mut hash: u64 = 0xcbf29ce484222325;
+    for &b in seed.as_bytes() {
+        hash ^= b as u64;
+        hash = hash.wrapping_mul(0x100000001b3);
+    }
+    hash.to_be_bytes()
+}
+
 #[derive(Debug, Clone, Copy, PartialEq, Eq)]
 pub enum TransportKind {
     Udp,
@@ -148,6 +172,14 @@ pub fn run_ble_teacher(
                         Ok(CheckInResult::OutOfRange { student_id, rssi_dbm }) => {
                             println!("[IGNORED]  {student_id} out of range ({rssi_dbm} dBm)");
                         }
+                        Ok(CheckInResult::DeviceConflict {
+                            student_id,
+                            bound_student_id,
+                        }) => {
+                            eprintln!(
+                                "[CONFLICT] rejected '{student_id}' from {addr}: device already bound to '{bound_student_id}'"
+                            );
+                        }
                         Err(err) => {
                             eprintln!("[REJECTED] BLE packet from {addr}: {err}");
                         }
@@ -176,7 +208,8 @@ pub fn run_ble_student(room_id: String, student_id: String, secret: Vec<u8>) -> 
 
         let now = now_secs();
         let nonce = (now & 0xffff_ffff) as u32;
-        let packet = TokenCodec::issue(&secret, &room_id, &student_id, now, nonce)
+        let device_id = desktop_device_id();
+        let packet = TokenCodec::issue(&secret, &room_id, &student_id, device_id, now, nonce)
             .map_err(|e| format!("token error: {e}"))?;
 
         let session = bluer::Session::new()

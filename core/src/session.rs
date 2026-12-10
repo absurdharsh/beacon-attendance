@@ -33,12 +33,18 @@ pub enum CheckInResult {
     Refreshed(AttendeeRecord),
     /// Packet was valid but the BLE signal was weaker than `rssi_threshold_dbm`.
     OutOfRange { student_id: String, rssi_dbm: i16 },
+    /// The same device_id already checked in for a different student_id in this session.
+    DeviceConflict {
+        student_id: String,
+        bound_student_id: String,
+    },
 }
 
 /// Manages the live `HashMap<String, AttendeeRecord>` of connected/checked-in students.
 pub struct SessionManager {
     config: SessionConfig,
     attendees: HashMap<String, AttendeeRecord>,
+    device_bindings: HashMap<[u8; 8], String>,
 }
 
 impl SessionManager {
@@ -47,6 +53,7 @@ impl SessionManager {
         Self {
             config,
             attendees: HashMap::new(),
+            device_bindings: HashMap::new(),
         }
     }
 
@@ -72,6 +79,15 @@ impl SessionManager {
             });
         }
 
+        if let Some(bound_student_id) = self.device_bindings.get(&token.device_id) {
+            if bound_student_id != &token.student_id {
+                return Ok(CheckInResult::DeviceConflict {
+                    student_id: token.student_id,
+                    bound_student_id: bound_student_id.clone(),
+                });
+            }
+        }
+
         if let Some(existing) = self.attendees.get_mut(&token.student_id) {
             existing.last_seen_secs = now_secs;
             if rssi_dbm > existing.best_rssi_dbm {
@@ -80,6 +96,9 @@ impl SessionManager {
             existing.check_in_count = existing.check_in_count.saturating_add(1);
             return Ok(CheckInResult::Refreshed(existing.clone()));
         }
+
+        self.device_bindings
+            .insert(token.device_id, token.student_id.clone());
 
         let record = AttendeeRecord {
             student_id: token.student_id.clone(),
@@ -137,7 +156,8 @@ mod tests {
     #[test]
     fn deduplicates_repeated_ble_packets_and_enforces_rssi() {
         let mut mgr = SessionManager::new(test_config());
-        let pkt = TokenCodec::issue(b"room-secret", "CS101", "alice", 100, 1).unwrap();
+        let dev = [1, 2, 3, 4, 5, 6, 7, 8];
+        let pkt = TokenCodec::issue(b"room-secret", "CS101", "alice", dev, 100, 1).unwrap();
 
         let far = mgr.process_packet(&pkt, -92, 102).unwrap();
         assert!(matches!(far, CheckInResult::OutOfRange { .. }));
@@ -161,9 +181,44 @@ mod tests {
     }
 
     #[test]
+    fn enforces_one_device_per_student_per_session() {
+        let mut mgr = SessionManager::new(test_config());
+        let dev_a = [0xaa; 8];
+        let dev_b = [0xbb; 8];
+
+        let pkt_alice = TokenCodec::issue(b"room-secret", "CS101", "alice", dev_a, 100, 1).unwrap();
+        assert!(matches!(
+            mgr.process_packet(&pkt_alice, -60, 101).unwrap(),
+            CheckInResult::CheckedIn(_)
+        ));
+
+        // Same device trying to check in a different student is rejected.
+        let pkt_bob_same_dev =
+            TokenCodec::issue(b"room-secret", "CS101", "bob", dev_a, 102, 2).unwrap();
+        assert_eq!(
+            mgr.process_packet(&pkt_bob_same_dev, -60, 103).unwrap(),
+            CheckInResult::DeviceConflict {
+                student_id: "bob".to_string(),
+                bound_student_id: "alice".to_string(),
+            }
+        );
+        assert_eq!(mgr.count(), 1);
+
+        // Different device can check in bob.
+        let pkt_bob_other_dev =
+            TokenCodec::issue(b"room-secret", "CS101", "bob", dev_b, 104, 3).unwrap();
+        assert!(matches!(
+            mgr.process_packet(&pkt_bob_other_dev, -60, 105).unwrap(),
+            CheckInResult::CheckedIn(_)
+        ));
+        assert_eq!(mgr.count(), 2);
+    }
+
+    #[test]
     fn prunes_stale_attendees() {
         let mut mgr = SessionManager::new(test_config());
-        let pkt = TokenCodec::issue(b"room-secret", "CS101", "bob", 100, 1).unwrap();
+        let dev = [7u8; 8];
+        let pkt = TokenCodec::issue(b"room-secret", "CS101", "bob", dev, 100, 1).unwrap();
         mgr.process_packet(&pkt, -60, 105).unwrap();
         assert_eq!(mgr.count(), 1);
 

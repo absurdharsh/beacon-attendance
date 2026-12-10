@@ -1,0 +1,20 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.beamsync.attendance.app-mergeDebugResources-48:/values-v16/values-v16.xml",
+            "map": [
+                {
+                    "source": "/home/beabsurdharsh/.gradle/caches/9.9.3/transforms/02df9e7342468d9285700152b97aaae0/transformed/appcompat-1.6.1/res/values-v16/values-v16.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endLines": "5",
+                        "endColumns": "12",
+                        "endOffsets": "223"
+                    }
+                }
+            ]
+        }
+    ]
+}

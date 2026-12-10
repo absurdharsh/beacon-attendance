@@ -1,7 +1,7 @@
 {
     "logs": [
         {
-            "outputFile": "com.beamsync.attendance.app-mergeDebugResources-39:/values-v30/values-v30.xml",
+            "outputFile": "com.beamsync.attendance.app-mergeDebugResources-48:/values-v30/values-v30.xml",
             "map": [
                 {
                     "source": "/home/beabsurdharsh/.gradle/caches/9.9.3/transforms/6e8fcb61272c9607084da9ca0f91d9de/transformed/material3-release/res/values-v30/values-v30.xml",

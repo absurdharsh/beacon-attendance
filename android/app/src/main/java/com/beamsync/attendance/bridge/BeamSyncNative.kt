@@ -20,6 +20,7 @@ object BeamSyncNative {
         secret: ByteArray,
         roomId: String,
         studentId: String,
+        deviceId: ByteArray,
         issuedAtSecs: Long,
         nonce: Int,
     ): ByteArray?

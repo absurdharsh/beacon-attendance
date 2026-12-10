@@ -1,9 +1,30 @@
 -- Merging decision tree log ---
+provider#androidx.core.content.FileProvider
+INJECTED from /home/beabsurdharsh/repos/beacon-attendance/android/app/src/main/AndroidManifest.xml:23:9-31:20
+	android:grantUriPermissions
+		ADDED from /home/beabsurdharsh/repos/beacon-attendance/android/app/src/main/AndroidManifest.xml:27:13-47
+	android:authorities
+		INJECTED from /home/beabsurdharsh/repos/beacon-attendance/android/app/src/main/AndroidManifest.xml
+		ADDED from /home/beabsurdharsh/repos/beacon-attendance/android/app/src/main/AndroidManifest.xml:25:13-64
+	android:exported
+		ADDED from /home/beabsurdharsh/repos/beacon-attendance/android/app/src/main/AndroidManifest.xml:26:13-37
+	android:name
+		ADDED from /home/beabsurdharsh/repos/beacon-attendance/android/app/src/main/AndroidManifest.xml:24:13-62
 manifest
-ADDED from /home/beabsurdharsh/repos/beacon-attendance/android/app/src/main/AndroidManifest.xml:2:1-30:12
-INJECTED from /home/beabsurdharsh/repos/beacon-attendance/android/app/src/main/AndroidManifest.xml:2:1-30:12
-INJECTED from /home/beabsurdharsh/repos/beacon-attendance/android/app/src/main/AndroidManifest.xml:2:1-30:12
-INJECTED from /home/beabsurdharsh/repos/beacon-attendance/android/app/src/main/AndroidManifest.xml:2:1-30:12
+ADDED from /home/beabsurdharsh/repos/beacon-attendance/android/app/src/main/AndroidManifest.xml:2:1-41:12
+INJECTED from /home/beabsurdharsh/repos/beacon-attendance/android/app/src/main/AndroidManifest.xml:2:1-41:12
+INJECTED from /home/beabsurdharsh/repos/beacon-attendance/android/app/src/main/AndroidManifest.xml:2:1-41:12
+INJECTED from /home/beabsurdharsh/repos/beacon-attendance/android/app/src/main/AndroidManifest.xml:2:1-41:12
+MERGED from [com.google.mlkit:text-recognition:16.0.1] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/68e1cc737526f6ff3c6bf38914942701/transformed/text-recognition-16.0.1/AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.android.gms:play-services-mlkit-text-recognition:19.0.1] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/2861d9d45b14efabd6ab00df70c54d56/transformed/play-services-mlkit-text-recognition-19.0.1/AndroidManifest.xml:2:1-8:12
+MERGED from [com.google.mlkit:text-recognition-bundled-common:17.0.0] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/0420e12b12d38240ad6fe510c13197d6/transformed/text-recognition-bundled-common-17.0.0/AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.android.gms:play-services-mlkit-text-recognition-common:19.1.0] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/dceb5ee34badda8920de839f0de36077/transformed/play-services-mlkit-text-recognition-common-19.1.0/AndroidManifest.xml:2:1-18:12
+MERGED from [com.google.mlkit:vision-common:17.3.0] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/a789747590e78a14b0966ee53b13d35f/transformed/vision-common-17.3.0/AndroidManifest.xml:2:1-18:12
+MERGED from [com.google.mlkit:common:18.11.0] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/a7f665353d1023ab460addd4a7ad2be8/transformed/common-18.11.0/AndroidManifest.xml:2:1-26:12
+MERGED from [com.google.android.gms:play-services-base:18.5.0] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/17f9d8a68e051093ea64cd5dc12fcce6/transformed/play-services-base-18.5.0/AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.mlkit:vision-interfaces:16.3.0] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/1b58885b7740e459dc9dcd30ba2c6d76/transformed/vision-interfaces-16.3.0/AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.android.gms:play-services-tasks:18.2.0] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/efe2a3bc6c7753ea38aafcffaa45b3aa/transformed/play-services-tasks-18.2.0/AndroidManifest.xml:2:1-5:12
+MERGED from [com.google.android.gms:play-services-basement:18.4.0] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/bc4cf4ba7b5696462ca9f37221256ec4/transformed/play-services-basement-18.4.0/AndroidManifest.xml:2:1-9:12
 MERGED from [androidx.compose.material3:material3-android:1.3.0] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/6e8fcb61272c9607084da9ca0f91d9de/transformed/material3-release/AndroidManifest.xml:17:1-22:12
 MERGED from [androidx.activity:activity-compose:1.9.2] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/bb2a6be0eebbedd25b1c1f5f83fd1e44/transformed/activity-compose-1.9.2/AndroidManifest.xml:2:1-7:12
 MERGED from [androidx.compose.material:material-ripple-android:1.7.3] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/103f115f6438aeffcbfe9fdccdfe4e0d/transformed/material-ripple-release/AndroidManifest.xml:2:1-7:12
@@ -19,32 +40,54 @@ MERGED from [androidx.compose.ui:ui-util-android:1.7.3] /home/beabsurdharsh/.gra
 MERGED from [androidx.compose.ui:ui-text-android:1.7.3] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/2e5971a08f5ba3646ba6f1db2f4316fd/transformed/ui-text-release/AndroidManifest.xml:2:1-7:12
 MERGED from [androidx.compose.ui:ui-android:1.7.3] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/656549a28ef4be1a91bbe46293498608/transformed/ui-release/AndroidManifest.xml:2:1-7:12
 MERGED from [androidx.activity:activity-ktx:1.9.2] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/cdae94282995bbfb0ca6c5c7190f0e00/transformed/activity-ktx-1.9.2/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.appcompat:appcompat-resources:1.6.1] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/04af6848e99c812b8b9ea05e26652e28/transformed/appcompat-resources-1.6.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.appcompat:appcompat:1.6.1] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/02df9e7342468d9285700152b97aaae0/transformed/appcompat-1.6.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.fragment:fragment:1.3.6] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/2e9ad021236e976fe41f7545a5a3b27c/transformed/fragment-1.3.6/AndroidManifest.xml:17:1-24:12
 MERGED from [androidx.activity:activity:1.9.2] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/eaa897da0f94d6194305e9df986c8903/transformed/activity-1.9.2/AndroidManifest.xml:17:1-22:12
 MERGED from [androidx.autofill:autofill:1.0.0] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/6bb5c955307a9c47a2b3c045a7b737c7/transformed/autofill-1.0.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.drawerlayout:drawerlayout:1.0.0] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/98ccf273b095fa2b5e9ff298f6665421/transformed/drawerlayout-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.viewpager:viewpager:1.0.0] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/46f6b3d2d5e369b6c44e9d33e605df99/transformed/viewpager-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.loader:loader:1.0.0] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/2b9deec4557b46bf1a9b4680f2a09458/transformed/loader-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/2b959858af12704830fe0910b8e6e0a1/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/ce778f05a5769c7c52552cf803b3fd27/transformed/vectordrawable-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.customview:customview:1.0.0] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/455ad1c203a00a66c3b5330c093c78ef/transformed/customview-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.emoji2:emoji2-views-helper:1.3.0] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/27e62457c7a21e7722f52416f377e43b/transformed/emoji2-views-helper-1.3.0/AndroidManifest.xml:2:1-7:12
 MERGED from [androidx.emoji2:emoji2:1.3.0] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/c6056116ed09ea9ee1796987aa7dbfa9/transformed/emoji2-1.3.0/AndroidManifest.xml:17:1-35:12
 MERGED from [androidx.graphics:graphics-path:1.0.1] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/7e1bafdd8906f1078f95b147efa54b53/transformed/graphics-path-1.0.1/AndroidManifest.xml:2:1-7:12
 MERGED from [androidx.core:core:1.13.1] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/088aa1a1ca1cd0070c01c0385129f693/transformed/core-1.13.1/AndroidManifest.xml:17:1-30:12
 MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/9d45ba1b0554e8ef416dbf20e6a68827/transformed/customview-poolingcontainer-1.0.0/AndroidManifest.xml:17:1-23:12
 MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/df660fd1b858cb7fe0ae0a467c96b2f5/transformed/savedstate-ktx-1.2.1/AndroidManifest.xml:17:1-22:12
 MERGED from [androidx.savedstate:savedstate:1.2.1] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/cb35194ec254272eca3b06fd4ac5cbbb/transformed/savedstate-1.2.1/AndroidManifest.xml:17:1-22:12
-MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.8.3] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/021d1967bff3f009ceaa8232a2e3d407/transformed/lifecycle-livedata-core-2.8.3/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.8.3] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/ec509845ba73845b97e15f812d85d395/transformed/lifecycle-livedata-core-ktx-2.8.3/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.8.3] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/de0b4214740679992fadfa72540d12c4/transformed/lifecycle-viewmodel-2.8.3/AndroidManifest.xml:2:1-5:12
 MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.8.3] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/91ad022b512f9b21f34fe6cec3681666/transformed/lifecycle-viewmodel-release/AndroidManifest.xml:17:1-22:12
 MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.8.3] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/a33e15b08ec8dbd1f3ed9d76b3ef363d/transformed/lifecycle-runtime-ktx-release/AndroidManifest.xml:2:1-7:12
 MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.8.3] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/665f72afe43515741f1bcaea7e9ef690/transformed/lifecycle-runtime-release/AndroidManifest.xml:17:1-22:12
-MERGED from [androidx.lifecycle:lifecycle-process:2.8.3] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/160b9e3e80a1b7472999533576a9571d/transformed/lifecycle-process-2.8.3/AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.8.3] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/e2deb93c73cd67297d498b8120f4cddc/transformed/lifecycle-livedata-2.8.3/AndroidManifest.xml:17:1-22:12
 MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.8.3] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/386aa44fbe908d2b41b5d50e5ed4cf4b/transformed/lifecycle-viewmodel-ktx-2.8.3/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.3] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/160b9e3e80a1b7472999533576a9571d/transformed/lifecycle-process-2.8.3/AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.8.3] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/021d1967bff3f009ceaa8232a2e3d407/transformed/lifecycle-livedata-core-2.8.3/AndroidManifest.xml:17:1-22:12
 MERGED from [androidx.lifecycle:lifecycle-runtime-compose-android:2.8.3] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/e0a174ce479fedb799f581ac7a62ce0d/transformed/lifecycle-runtime-compose-release/AndroidManifest.xml:2:1-7:12
 MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.8.3] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/7b0eda740190eadf5d8344e21a009df8/transformed/lifecycle-viewmodel-savedstate-2.8.3/AndroidManifest.xml:17:1-22:12
 MERGED from [androidx.core:core-ktx:1.13.1] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/56327e4c3822b7e8cd7cdef28664d900/transformed/core-ktx-1.13.1/AndroidManifest.xml:2:1-7:12
 MERGED from [androidx.compose.runtime:runtime-android:1.7.3] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/79904526c770c75c1bc22b0b95666c25/transformed/runtime-release/AndroidManifest.xml:2:1-7:12
 MERGED from [androidx.compose.runtime:runtime-saveable-android:1.7.3] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/0da3bd7863e1d193f9050d56602d2eaa/transformed/runtime-saveable-release/AndroidManifest.xml:2:1-7:12
 MERGED from [androidx.annotation:annotation-experimental:1.4.1] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/37a980237d86fce5f9e9a4d9101123cf/transformed/annotation-experimental-1.4.1/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.security:security-crypto:1.1.0-alpha06] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/1a3382fd00a6de5d8fe96378176a8e4d/transformed/security-crypto-1.1.0-alpha06/AndroidManifest.xml:17:1-22:12
 MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/9533db9dfd5b8d47ea7fd68211647ec5/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:17:1-27:12
 MERGED from [androidx.interpolator:interpolator:1.0.0] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/57c3a94ca80458c8f265c02f86c0bb90/transformed/interpolator-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [com.google.android.datatransport:transport-backend-cct:2.3.3] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/190adc40fef60b500e3b95637457ca9b/transformed/transport-backend-cct-2.3.3/AndroidManifest.xml:15:1-38:12
+MERGED from [com.google.android.datatransport:transport-runtime:2.2.6] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/8c12d4145e808f6f0a30466f9b93b644/transformed/transport-runtime-2.2.6/AndroidManifest.xml:15:1-41:12
+MERGED from [com.google.android.datatransport:transport-api:2.2.1] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/4ad160bb2187d8b1f58fe1f63fd7369e/transformed/transport-api-2.2.1/AndroidManifest.xml:15:1-22:12
+MERGED from [com.google.firebase:firebase-components:16.1.0] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/2114f2aa9129473df748304ef4525e03/transformed/firebase-components-16.1.0/AndroidManifest.xml:15:1-23:12
+MERGED from [com.google.firebase:firebase-encoders-json:17.1.0] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/51c15dcb56f2df0bbaaf9dfc98d48aa5/transformed/firebase-encoders-json-17.1.0/AndroidManifest.xml:15:1-23:12
 MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/fb97754f8a29db9eaf52d41d57a53989/transformed/profileinstaller-1.3.1/AndroidManifest.xml:17:1-55:12
 MERGED from [androidx.startup:startup-runtime:1.1.1] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/d13c52dbd0f66878c7cef2f580db9eff/transformed/startup-runtime-1.1.1/AndroidManifest.xml:17:1-33:12
 MERGED from [androidx.tracing:tracing:1.0.0] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/092a5fa663d62010c70946d3a28587ad/transformed/tracing-1.0.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/164818e2c7d04cf6580e99f1d95963ed/transformed/cursoradapter-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.exifinterface:exifinterface:1.0.0] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/5bcc1b10a4e87809dc66e1af52f02d69/transformed/exifinterface-1.0.0/AndroidManifest.xml:17:1-22:12
 MERGED from [androidx.arch.core:core-runtime:2.2.0] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/66cd15e3c1d12b98b0f5c4e0be118592/transformed/core-runtime-2.2.0/AndroidManifest.xml:17:1-22:12
+MERGED from [com.google.android.odml:image:1.0.0-beta1] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/9d4bd7e4b25e55200443123ca7883ee4/transformed/image-1.0.0-beta1/AndroidManifest.xml:2:1-9:12
 	package
 		INJECTED from /home/beabsurdharsh/repos/beacon-attendance/android/app/src/main/AndroidManifest.xml
 	android:versionName
@@ -91,9 +134,31 @@ ADDED from /home/beabsurdharsh/repos/beacon-attendance/android/app/src/main/Andr
 		ADDED from /home/beabsurdharsh/repos/beacon-attendance/android/app/src/main/AndroidManifest.xml:14:64-87
 	android:name
 		ADDED from /home/beabsurdharsh/repos/beacon-attendance/android/app/src/main/AndroidManifest.xml:14:19-63
+uses-permission#android.permission.CAMERA
+ADDED from /home/beabsurdharsh/repos/beacon-attendance/android/app/src/main/AndroidManifest.xml:15:5-65
+	android:name
+		ADDED from /home/beabsurdharsh/repos/beacon-attendance/android/app/src/main/AndroidManifest.xml:15:22-62
+uses-feature#android.hardware.camera
+ADDED from /home/beabsurdharsh/repos/beacon-attendance/android/app/src/main/AndroidManifest.xml:16:5-85
+	android:required
+		ADDED from /home/beabsurdharsh/repos/beacon-attendance/android/app/src/main/AndroidManifest.xml:16:58-82
+	android:name
+		ADDED from /home/beabsurdharsh/repos/beacon-attendance/android/app/src/main/AndroidManifest.xml:16:19-57
 application
-ADDED from /home/beabsurdharsh/repos/beacon-attendance/android/app/src/main/AndroidManifest.xml:16:5-29:19
-INJECTED from /home/beabsurdharsh/repos/beacon-attendance/android/app/src/main/AndroidManifest.xml:16:5-29:19
+ADDED from /home/beabsurdharsh/repos/beacon-attendance/android/app/src/main/AndroidManifest.xml:18:5-40:19
+INJECTED from /home/beabsurdharsh/repos/beacon-attendance/android/app/src/main/AndroidManifest.xml:18:5-40:19
+MERGED from [com.google.android.gms:play-services-mlkit-text-recognition-common:19.1.0] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/dceb5ee34badda8920de839f0de36077/transformed/play-services-mlkit-text-recognition-common-19.1.0/AndroidManifest.xml:8:5-16:19
+MERGED from [com.google.android.gms:play-services-mlkit-text-recognition-common:19.1.0] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/dceb5ee34badda8920de839f0de36077/transformed/play-services-mlkit-text-recognition-common-19.1.0/AndroidManifest.xml:8:5-16:19
+MERGED from [com.google.mlkit:vision-common:17.3.0] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/a789747590e78a14b0966ee53b13d35f/transformed/vision-common-17.3.0/AndroidManifest.xml:8:5-16:19
+MERGED from [com.google.mlkit:vision-common:17.3.0] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/a789747590e78a14b0966ee53b13d35f/transformed/vision-common-17.3.0/AndroidManifest.xml:8:5-16:19
+MERGED from [com.google.mlkit:common:18.11.0] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/a7f665353d1023ab460addd4a7ad2be8/transformed/common-18.11.0/AndroidManifest.xml:8:5-24:19
+MERGED from [com.google.mlkit:common:18.11.0] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/a7f665353d1023ab460addd4a7ad2be8/transformed/common-18.11.0/AndroidManifest.xml:8:5-24:19
+MERGED from [com.google.android.gms:play-services-base:18.5.0] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/17f9d8a68e051093ea64cd5dc12fcce6/transformed/play-services-base-18.5.0/AndroidManifest.xml:4:5-6:19
+MERGED from [com.google.android.gms:play-services-base:18.5.0] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/17f9d8a68e051093ea64cd5dc12fcce6/transformed/play-services-base-18.5.0/AndroidManifest.xml:4:5-6:19
+MERGED from [com.google.android.gms:play-services-tasks:18.2.0] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/efe2a3bc6c7753ea38aafcffaa45b3aa/transformed/play-services-tasks-18.2.0/AndroidManifest.xml:4:5-20
+MERGED from [com.google.android.gms:play-services-tasks:18.2.0] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/efe2a3bc6c7753ea38aafcffaa45b3aa/transformed/play-services-tasks-18.2.0/AndroidManifest.xml:4:5-20
+MERGED from [com.google.android.gms:play-services-basement:18.4.0] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/bc4cf4ba7b5696462ca9f37221256ec4/transformed/play-services-basement-18.4.0/AndroidManifest.xml:5:5-7:19
+MERGED from [com.google.android.gms:play-services-basement:18.4.0] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/bc4cf4ba7b5696462ca9f37221256ec4/transformed/play-services-basement-18.4.0/AndroidManifest.xml:5:5-7:19
 MERGED from [androidx.emoji2:emoji2:1.3.0] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/c6056116ed09ea9ee1796987aa7dbfa9/transformed/emoji2-1.3.0/AndroidManifest.xml:23:5-33:19
 MERGED from [androidx.emoji2:emoji2:1.3.0] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/c6056116ed09ea9ee1796987aa7dbfa9/transformed/emoji2-1.3.0/AndroidManifest.xml:23:5-33:19
 MERGED from [androidx.core:core:1.13.1] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/088aa1a1ca1cd0070c01c0385129f693/transformed/core-1.13.1/AndroidManifest.xml:28:5-89
@@ -102,42 +167,74 @@ MERGED from [androidx.lifecycle:lifecycle-process:2.8.3] /home/beabsurdharsh/.gr
 MERGED from [androidx.lifecycle:lifecycle-process:2.8.3] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/160b9e3e80a1b7472999533576a9571d/transformed/lifecycle-process-2.8.3/AndroidManifest.xml:23:5-33:19
 MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/9533db9dfd5b8d47ea7fd68211647ec5/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:24:5-25:19
 MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/9533db9dfd5b8d47ea7fd68211647ec5/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:24:5-25:19
+MERGED from [com.google.android.datatransport:transport-backend-cct:2.3.3] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/190adc40fef60b500e3b95637457ca9b/transformed/transport-backend-cct-2.3.3/AndroidManifest.xml:28:5-36:19
+MERGED from [com.google.android.datatransport:transport-backend-cct:2.3.3] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/190adc40fef60b500e3b95637457ca9b/transformed/transport-backend-cct-2.3.3/AndroidManifest.xml:28:5-36:19
+MERGED from [com.google.android.datatransport:transport-runtime:2.2.6] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/8c12d4145e808f6f0a30466f9b93b644/transformed/transport-runtime-2.2.6/AndroidManifest.xml:25:5-39:19
+MERGED from [com.google.android.datatransport:transport-runtime:2.2.6] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/8c12d4145e808f6f0a30466f9b93b644/transformed/transport-runtime-2.2.6/AndroidManifest.xml:25:5-39:19
 MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/fb97754f8a29db9eaf52d41d57a53989/transformed/profileinstaller-1.3.1/AndroidManifest.xml:23:5-53:19
 MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/fb97754f8a29db9eaf52d41d57a53989/transformed/profileinstaller-1.3.1/AndroidManifest.xml:23:5-53:19
 MERGED from [androidx.startup:startup-runtime:1.1.1] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/d13c52dbd0f66878c7cef2f580db9eff/transformed/startup-runtime-1.1.1/AndroidManifest.xml:25:5-31:19
 MERGED from [androidx.startup:startup-runtime:1.1.1] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/d13c52dbd0f66878c7cef2f580db9eff/transformed/startup-runtime-1.1.1/AndroidManifest.xml:25:5-31:19
+MERGED from [com.google.android.odml:image:1.0.0-beta1] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/9d4bd7e4b25e55200443123ca7883ee4/transformed/image-1.0.0-beta1/AndroidManifest.xml:7:5-20
+MERGED from [com.google.android.odml:image:1.0.0-beta1] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/9d4bd7e4b25e55200443123ca7883ee4/transformed/image-1.0.0-beta1/AndroidManifest.xml:7:5-20
 	android:extractNativeLibs
 		INJECTED from /home/beabsurdharsh/repos/beacon-attendance/android/app/src/main/AndroidManifest.xml
 	android:appComponentFactory
 		ADDED from [androidx.core:core:1.13.1] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/088aa1a1ca1cd0070c01c0385129f693/transformed/core-1.13.1/AndroidManifest.xml:28:18-86
 	android:supportsRtl
-		ADDED from /home/beabsurdharsh/repos/beacon-attendance/android/app/src/main/AndroidManifest.xml:19:9-35
+		ADDED from /home/beabsurdharsh/repos/beacon-attendance/android/app/src/main/AndroidManifest.xml:21:9-35
 	android:label
-		ADDED from /home/beabsurdharsh/repos/beacon-attendance/android/app/src/main/AndroidManifest.xml:18:9-37
+		ADDED from /home/beabsurdharsh/repos/beacon-attendance/android/app/src/main/AndroidManifest.xml:20:9-37
 	android:allowBackup
-		ADDED from /home/beabsurdharsh/repos/beacon-attendance/android/app/src/main/AndroidManifest.xml:17:9-35
+		ADDED from /home/beabsurdharsh/repos/beacon-attendance/android/app/src/main/AndroidManifest.xml:19:9-35
 	android:theme
-		ADDED from /home/beabsurdharsh/repos/beacon-attendance/android/app/src/main/AndroidManifest.xml:20:9-72
+		ADDED from /home/beabsurdharsh/repos/beacon-attendance/android/app/src/main/AndroidManifest.xml:22:9-72
 activity#com.beamsync.attendance.MainActivity
-ADDED from /home/beabsurdharsh/repos/beacon-attendance/android/app/src/main/AndroidManifest.xml:21:9-28:20
+ADDED from /home/beabsurdharsh/repos/beacon-attendance/android/app/src/main/AndroidManifest.xml:32:9-39:20
 	android:exported
-		ADDED from /home/beabsurdharsh/repos/beacon-attendance/android/app/src/main/AndroidManifest.xml:23:13-36
+		ADDED from /home/beabsurdharsh/repos/beacon-attendance/android/app/src/main/AndroidManifest.xml:34:13-36
 	android:name
-		ADDED from /home/beabsurdharsh/repos/beacon-attendance/android/app/src/main/AndroidManifest.xml:22:13-41
+		ADDED from /home/beabsurdharsh/repos/beacon-attendance/android/app/src/main/AndroidManifest.xml:33:13-41
 intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
-ADDED from /home/beabsurdharsh/repos/beacon-attendance/android/app/src/main/AndroidManifest.xml:24:13-27:29
+ADDED from /home/beabsurdharsh/repos/beacon-attendance/android/app/src/main/AndroidManifest.xml:35:13-38:29
 action#android.intent.action.MAIN
-ADDED from /home/beabsurdharsh/repos/beacon-attendance/android/app/src/main/AndroidManifest.xml:25:17-69
+ADDED from /home/beabsurdharsh/repos/beacon-attendance/android/app/src/main/AndroidManifest.xml:36:17-69
 	android:name
-		ADDED from /home/beabsurdharsh/repos/beacon-attendance/android/app/src/main/AndroidManifest.xml:25:25-66
+		ADDED from /home/beabsurdharsh/repos/beacon-attendance/android/app/src/main/AndroidManifest.xml:36:25-66
 category#android.intent.category.LAUNCHER
-ADDED from /home/beabsurdharsh/repos/beacon-attendance/android/app/src/main/AndroidManifest.xml:26:17-77
+ADDED from /home/beabsurdharsh/repos/beacon-attendance/android/app/src/main/AndroidManifest.xml:37:17-77
 	android:name
-		ADDED from /home/beabsurdharsh/repos/beacon-attendance/android/app/src/main/AndroidManifest.xml:26:27-74
+		ADDED from /home/beabsurdharsh/repos/beacon-attendance/android/app/src/main/AndroidManifest.xml:37:27-74
+meta-data#android.support.FILE_PROVIDER_PATHS
+ADDED from /home/beabsurdharsh/repos/beacon-attendance/android/app/src/main/AndroidManifest.xml:28:13-30:54
+	android:resource
+		ADDED from /home/beabsurdharsh/repos/beacon-attendance/android/app/src/main/AndroidManifest.xml:30:17-51
+	android:name
+		ADDED from /home/beabsurdharsh/repos/beacon-attendance/android/app/src/main/AndroidManifest.xml:29:17-67
 uses-sdk
 INJECTED from /home/beabsurdharsh/repos/beacon-attendance/android/app/src/main/AndroidManifest.xml reason: use-sdk injection requested
 INJECTED from /home/beabsurdharsh/repos/beacon-attendance/android/app/src/main/AndroidManifest.xml
 INJECTED from /home/beabsurdharsh/repos/beacon-attendance/android/app/src/main/AndroidManifest.xml
+MERGED from [com.google.mlkit:text-recognition:16.0.1] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/68e1cc737526f6ff3c6bf38914942701/transformed/text-recognition-16.0.1/AndroidManifest.xml:5:5-44
+MERGED from [com.google.mlkit:text-recognition:16.0.1] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/68e1cc737526f6ff3c6bf38914942701/transformed/text-recognition-16.0.1/AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-mlkit-text-recognition:19.0.1] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/2861d9d45b14efabd6ab00df70c54d56/transformed/play-services-mlkit-text-recognition-19.0.1/AndroidManifest.xml:6:5-44
+MERGED from [com.google.android.gms:play-services-mlkit-text-recognition:19.0.1] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/2861d9d45b14efabd6ab00df70c54d56/transformed/play-services-mlkit-text-recognition-19.0.1/AndroidManifest.xml:6:5-44
+MERGED from [com.google.mlkit:text-recognition-bundled-common:17.0.0] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/0420e12b12d38240ad6fe510c13197d6/transformed/text-recognition-bundled-common-17.0.0/AndroidManifest.xml:5:5-44
+MERGED from [com.google.mlkit:text-recognition-bundled-common:17.0.0] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/0420e12b12d38240ad6fe510c13197d6/transformed/text-recognition-bundled-common-17.0.0/AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-mlkit-text-recognition-common:19.1.0] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/dceb5ee34badda8920de839f0de36077/transformed/play-services-mlkit-text-recognition-common-19.1.0/AndroidManifest.xml:6:5-44
+MERGED from [com.google.android.gms:play-services-mlkit-text-recognition-common:19.1.0] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/dceb5ee34badda8920de839f0de36077/transformed/play-services-mlkit-text-recognition-common-19.1.0/AndroidManifest.xml:6:5-44
+MERGED from [com.google.mlkit:vision-common:17.3.0] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/a789747590e78a14b0966ee53b13d35f/transformed/vision-common-17.3.0/AndroidManifest.xml:6:5-44
+MERGED from [com.google.mlkit:vision-common:17.3.0] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/a789747590e78a14b0966ee53b13d35f/transformed/vision-common-17.3.0/AndroidManifest.xml:6:5-44
+MERGED from [com.google.mlkit:common:18.11.0] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/a7f665353d1023ab460addd4a7ad2be8/transformed/common-18.11.0/AndroidManifest.xml:6:5-44
+MERGED from [com.google.mlkit:common:18.11.0] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/a7f665353d1023ab460addd4a7ad2be8/transformed/common-18.11.0/AndroidManifest.xml:6:5-44
+MERGED from [com.google.android.gms:play-services-base:18.5.0] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/17f9d8a68e051093ea64cd5dc12fcce6/transformed/play-services-base-18.5.0/AndroidManifest.xml:3:5-44
+MERGED from [com.google.android.gms:play-services-base:18.5.0] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/17f9d8a68e051093ea64cd5dc12fcce6/transformed/play-services-base-18.5.0/AndroidManifest.xml:3:5-44
+MERGED from [com.google.mlkit:vision-interfaces:16.3.0] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/1b58885b7740e459dc9dcd30ba2c6d76/transformed/vision-interfaces-16.3.0/AndroidManifest.xml:5:5-44
+MERGED from [com.google.mlkit:vision-interfaces:16.3.0] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/1b58885b7740e459dc9dcd30ba2c6d76/transformed/vision-interfaces-16.3.0/AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-tasks:18.2.0] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/efe2a3bc6c7753ea38aafcffaa45b3aa/transformed/play-services-tasks-18.2.0/AndroidManifest.xml:3:5-44
+MERGED from [com.google.android.gms:play-services-tasks:18.2.0] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/efe2a3bc6c7753ea38aafcffaa45b3aa/transformed/play-services-tasks-18.2.0/AndroidManifest.xml:3:5-44
+MERGED from [com.google.android.gms:play-services-basement:18.4.0] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/bc4cf4ba7b5696462ca9f37221256ec4/transformed/play-services-basement-18.4.0/AndroidManifest.xml:3:5-44
+MERGED from [com.google.android.gms:play-services-basement:18.4.0] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/bc4cf4ba7b5696462ca9f37221256ec4/transformed/play-services-basement-18.4.0/AndroidManifest.xml:3:5-44
 MERGED from [androidx.compose.material3:material3-android:1.3.0] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/6e8fcb61272c9607084da9ca0f91d9de/transformed/material3-release/AndroidManifest.xml:20:5-44
 MERGED from [androidx.compose.material3:material3-android:1.3.0] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/6e8fcb61272c9607084da9ca0f91d9de/transformed/material3-release/AndroidManifest.xml:20:5-44
 MERGED from [androidx.activity:activity-compose:1.9.2] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/bb2a6be0eebbedd25b1c1f5f83fd1e44/transformed/activity-compose-1.9.2/AndroidManifest.xml:5:5-44
@@ -168,10 +265,30 @@ MERGED from [androidx.compose.ui:ui-android:1.7.3] /home/beabsurdharsh/.gradle/c
 MERGED from [androidx.compose.ui:ui-android:1.7.3] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/656549a28ef4be1a91bbe46293498608/transformed/ui-release/AndroidManifest.xml:5:5-44
 MERGED from [androidx.activity:activity-ktx:1.9.2] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/cdae94282995bbfb0ca6c5c7190f0e00/transformed/activity-ktx-1.9.2/AndroidManifest.xml:5:5-44
 MERGED from [androidx.activity:activity-ktx:1.9.2] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/cdae94282995bbfb0ca6c5c7190f0e00/transformed/activity-ktx-1.9.2/AndroidManifest.xml:5:5-44
+MERGED from [androidx.appcompat:appcompat-resources:1.6.1] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/04af6848e99c812b8b9ea05e26652e28/transformed/appcompat-resources-1.6.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.appcompat:appcompat-resources:1.6.1] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/04af6848e99c812b8b9ea05e26652e28/transformed/appcompat-resources-1.6.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.appcompat:appcompat:1.6.1] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/02df9e7342468d9285700152b97aaae0/transformed/appcompat-1.6.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.appcompat:appcompat:1.6.1] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/02df9e7342468d9285700152b97aaae0/transformed/appcompat-1.6.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.fragment:fragment:1.3.6] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/2e9ad021236e976fe41f7545a5a3b27c/transformed/fragment-1.3.6/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.fragment:fragment:1.3.6] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/2e9ad021236e976fe41f7545a5a3b27c/transformed/fragment-1.3.6/AndroidManifest.xml:20:5-22:41
 MERGED from [androidx.activity:activity:1.9.2] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/eaa897da0f94d6194305e9df986c8903/transformed/activity-1.9.2/AndroidManifest.xml:20:5-44
 MERGED from [androidx.activity:activity:1.9.2] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/eaa897da0f94d6194305e9df986c8903/transformed/activity-1.9.2/AndroidManifest.xml:20:5-44
 MERGED from [androidx.autofill:autofill:1.0.0] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/6bb5c955307a9c47a2b3c045a7b737c7/transformed/autofill-1.0.0/AndroidManifest.xml:20:5-22:41
 MERGED from [androidx.autofill:autofill:1.0.0] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/6bb5c955307a9c47a2b3c045a7b737c7/transformed/autofill-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.drawerlayout:drawerlayout:1.0.0] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/98ccf273b095fa2b5e9ff298f6665421/transformed/drawerlayout-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.drawerlayout:drawerlayout:1.0.0] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/98ccf273b095fa2b5e9ff298f6665421/transformed/drawerlayout-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/46f6b3d2d5e369b6c44e9d33e605df99/transformed/viewpager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/46f6b3d2d5e369b6c44e9d33e605df99/transformed/viewpager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/2b9deec4557b46bf1a9b4680f2a09458/transformed/loader-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/2b9deec4557b46bf1a9b4680f2a09458/transformed/loader-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/2b959858af12704830fe0910b8e6e0a1/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/2b959858af12704830fe0910b8e6e0a1/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/ce778f05a5769c7c52552cf803b3fd27/transformed/vectordrawable-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/ce778f05a5769c7c52552cf803b3fd27/transformed/vectordrawable-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.customview:customview:1.0.0] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/455ad1c203a00a66c3b5330c093c78ef/transformed/customview-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.customview:customview:1.0.0] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/455ad1c203a00a66c3b5330c093c78ef/transformed/customview-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.emoji2:emoji2-views-helper:1.3.0] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/27e62457c7a21e7722f52416f377e43b/transformed/emoji2-views-helper-1.3.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2-views-helper:1.3.0] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/27e62457c7a21e7722f52416f377e43b/transformed/emoji2-views-helper-1.3.0/AndroidManifest.xml:5:5-44
 MERGED from [androidx.emoji2:emoji2:1.3.0] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/c6056116ed09ea9ee1796987aa7dbfa9/transformed/emoji2-1.3.0/AndroidManifest.xml:21:5-44
 MERGED from [androidx.emoji2:emoji2:1.3.0] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/c6056116ed09ea9ee1796987aa7dbfa9/transformed/emoji2-1.3.0/AndroidManifest.xml:21:5-44
 MERGED from [androidx.graphics:graphics-path:1.0.1] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/7e1bafdd8906f1078f95b147efa54b53/transformed/graphics-path-1.0.1/AndroidManifest.xml:5:5-44
@@ -184,18 +301,24 @@ MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] /home/beabsurdharsh/.grad
 MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/df660fd1b858cb7fe0ae0a467c96b2f5/transformed/savedstate-ktx-1.2.1/AndroidManifest.xml:20:5-44
 MERGED from [androidx.savedstate:savedstate:1.2.1] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/cb35194ec254272eca3b06fd4ac5cbbb/transformed/savedstate-1.2.1/AndroidManifest.xml:20:5-44
 MERGED from [androidx.savedstate:savedstate:1.2.1] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/cb35194ec254272eca3b06fd4ac5cbbb/transformed/savedstate-1.2.1/AndroidManifest.xml:20:5-44
-MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.8.3] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/021d1967bff3f009ceaa8232a2e3d407/transformed/lifecycle-livedata-core-2.8.3/AndroidManifest.xml:20:5-44
-MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.8.3] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/021d1967bff3f009ceaa8232a2e3d407/transformed/lifecycle-livedata-core-2.8.3/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.8.3] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/ec509845ba73845b97e15f812d85d395/transformed/lifecycle-livedata-core-ktx-2.8.3/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.8.3] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/ec509845ba73845b97e15f812d85d395/transformed/lifecycle-livedata-core-ktx-2.8.3/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.8.3] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/de0b4214740679992fadfa72540d12c4/transformed/lifecycle-viewmodel-2.8.3/AndroidManifest.xml:4:5-43
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.8.3] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/de0b4214740679992fadfa72540d12c4/transformed/lifecycle-viewmodel-2.8.3/AndroidManifest.xml:4:5-43
 MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.8.3] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/91ad022b512f9b21f34fe6cec3681666/transformed/lifecycle-viewmodel-release/AndroidManifest.xml:20:5-44
 MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.8.3] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/91ad022b512f9b21f34fe6cec3681666/transformed/lifecycle-viewmodel-release/AndroidManifest.xml:20:5-44
 MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.8.3] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/a33e15b08ec8dbd1f3ed9d76b3ef363d/transformed/lifecycle-runtime-ktx-release/AndroidManifest.xml:5:5-44
 MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.8.3] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/a33e15b08ec8dbd1f3ed9d76b3ef363d/transformed/lifecycle-runtime-ktx-release/AndroidManifest.xml:5:5-44
 MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.8.3] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/665f72afe43515741f1bcaea7e9ef690/transformed/lifecycle-runtime-release/AndroidManifest.xml:20:5-44
 MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.8.3] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/665f72afe43515741f1bcaea7e9ef690/transformed/lifecycle-runtime-release/AndroidManifest.xml:20:5-44
-MERGED from [androidx.lifecycle:lifecycle-process:2.8.3] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/160b9e3e80a1b7472999533576a9571d/transformed/lifecycle-process-2.8.3/AndroidManifest.xml:21:5-44
-MERGED from [androidx.lifecycle:lifecycle-process:2.8.3] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/160b9e3e80a1b7472999533576a9571d/transformed/lifecycle-process-2.8.3/AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.8.3] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/e2deb93c73cd67297d498b8120f4cddc/transformed/lifecycle-livedata-2.8.3/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.8.3] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/e2deb93c73cd67297d498b8120f4cddc/transformed/lifecycle-livedata-2.8.3/AndroidManifest.xml:20:5-44
 MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.8.3] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/386aa44fbe908d2b41b5d50e5ed4cf4b/transformed/lifecycle-viewmodel-ktx-2.8.3/AndroidManifest.xml:5:5-44
 MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.8.3] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/386aa44fbe908d2b41b5d50e5ed4cf4b/transformed/lifecycle-viewmodel-ktx-2.8.3/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.3] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/160b9e3e80a1b7472999533576a9571d/transformed/lifecycle-process-2.8.3/AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.3] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/160b9e3e80a1b7472999533576a9571d/transformed/lifecycle-process-2.8.3/AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.8.3] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/021d1967bff3f009ceaa8232a2e3d407/transformed/lifecycle-livedata-core-2.8.3/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.8.3] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/021d1967bff3f009ceaa8232a2e3d407/transformed/lifecycle-livedata-core-2.8.3/AndroidManifest.xml:20:5-44
 MERGED from [androidx.lifecycle:lifecycle-runtime-compose-android:2.8.3] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/e0a174ce479fedb799f581ac7a62ce0d/transformed/lifecycle-runtime-compose-release/AndroidManifest.xml:5:5-44
 MERGED from [androidx.lifecycle:lifecycle-runtime-compose-android:2.8.3] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/e0a174ce479fedb799f581ac7a62ce0d/transformed/lifecycle-runtime-compose-release/AndroidManifest.xml:5:5-44
 MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.8.3] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/7b0eda740190eadf5d8344e21a009df8/transformed/lifecycle-viewmodel-savedstate-2.8.3/AndroidManifest.xml:20:5-44
@@ -208,22 +331,96 @@ MERGED from [androidx.compose.runtime:runtime-saveable-android:1.7.3] /home/beab
 MERGED from [androidx.compose.runtime:runtime-saveable-android:1.7.3] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/0da3bd7863e1d193f9050d56602d2eaa/transformed/runtime-saveable-release/AndroidManifest.xml:5:5-44
 MERGED from [androidx.annotation:annotation-experimental:1.4.1] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/37a980237d86fce5f9e9a4d9101123cf/transformed/annotation-experimental-1.4.1/AndroidManifest.xml:5:5-44
 MERGED from [androidx.annotation:annotation-experimental:1.4.1] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/37a980237d86fce5f9e9a4d9101123cf/transformed/annotation-experimental-1.4.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.security:security-crypto:1.1.0-alpha06] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/1a3382fd00a6de5d8fe96378176a8e4d/transformed/security-crypto-1.1.0-alpha06/AndroidManifest.xml:20:5-44
+MERGED from [androidx.security:security-crypto:1.1.0-alpha06] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/1a3382fd00a6de5d8fe96378176a8e4d/transformed/security-crypto-1.1.0-alpha06/AndroidManifest.xml:20:5-44
 MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/9533db9dfd5b8d47ea7fd68211647ec5/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:20:5-22:41
 MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/9533db9dfd5b8d47ea7fd68211647ec5/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:20:5-22:41
 MERGED from [androidx.interpolator:interpolator:1.0.0] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/57c3a94ca80458c8f265c02f86c0bb90/transformed/interpolator-1.0.0/AndroidManifest.xml:20:5-44
 MERGED from [androidx.interpolator:interpolator:1.0.0] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/57c3a94ca80458c8f265c02f86c0bb90/transformed/interpolator-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.datatransport:transport-backend-cct:2.3.3] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/190adc40fef60b500e3b95637457ca9b/transformed/transport-backend-cct-2.3.3/AndroidManifest.xml:19:5-21:41
+MERGED from [com.google.android.datatransport:transport-backend-cct:2.3.3] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/190adc40fef60b500e3b95637457ca9b/transformed/transport-backend-cct-2.3.3/AndroidManifest.xml:19:5-21:41
+MERGED from [com.google.android.datatransport:transport-runtime:2.2.6] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/8c12d4145e808f6f0a30466f9b93b644/transformed/transport-runtime-2.2.6/AndroidManifest.xml:18:5-20:41
+MERGED from [com.google.android.datatransport:transport-runtime:2.2.6] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/8c12d4145e808f6f0a30466f9b93b644/transformed/transport-runtime-2.2.6/AndroidManifest.xml:18:5-20:41
+MERGED from [com.google.android.datatransport:transport-api:2.2.1] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/4ad160bb2187d8b1f58fe1f63fd7369e/transformed/transport-api-2.2.1/AndroidManifest.xml:18:5-20:41
+MERGED from [com.google.android.datatransport:transport-api:2.2.1] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/4ad160bb2187d8b1f58fe1f63fd7369e/transformed/transport-api-2.2.1/AndroidManifest.xml:18:5-20:41
+MERGED from [com.google.firebase:firebase-components:16.1.0] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/2114f2aa9129473df748304ef4525e03/transformed/firebase-components-16.1.0/AndroidManifest.xml:19:5-21:41
+MERGED from [com.google.firebase:firebase-components:16.1.0] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/2114f2aa9129473df748304ef4525e03/transformed/firebase-components-16.1.0/AndroidManifest.xml:19:5-21:41
+MERGED from [com.google.firebase:firebase-encoders-json:17.1.0] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/51c15dcb56f2df0bbaaf9dfc98d48aa5/transformed/firebase-encoders-json-17.1.0/AndroidManifest.xml:19:5-21:41
+MERGED from [com.google.firebase:firebase-encoders-json:17.1.0] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/51c15dcb56f2df0bbaaf9dfc98d48aa5/transformed/firebase-encoders-json-17.1.0/AndroidManifest.xml:19:5-21:41
 MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/fb97754f8a29db9eaf52d41d57a53989/transformed/profileinstaller-1.3.1/AndroidManifest.xml:21:5-44
 MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/fb97754f8a29db9eaf52d41d57a53989/transformed/profileinstaller-1.3.1/AndroidManifest.xml:21:5-44
 MERGED from [androidx.startup:startup-runtime:1.1.1] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/d13c52dbd0f66878c7cef2f580db9eff/transformed/startup-runtime-1.1.1/AndroidManifest.xml:21:5-23:41
 MERGED from [androidx.startup:startup-runtime:1.1.1] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/d13c52dbd0f66878c7cef2f580db9eff/transformed/startup-runtime-1.1.1/AndroidManifest.xml:21:5-23:41
 MERGED from [androidx.tracing:tracing:1.0.0] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/092a5fa663d62010c70946d3a28587ad/transformed/tracing-1.0.0/AndroidManifest.xml:20:5-22:41
 MERGED from [androidx.tracing:tracing:1.0.0] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/092a5fa663d62010c70946d3a28587ad/transformed/tracing-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/164818e2c7d04cf6580e99f1d95963ed/transformed/cursoradapter-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/164818e2c7d04cf6580e99f1d95963ed/transformed/cursoradapter-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.exifinterface:exifinterface:1.0.0] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/5bcc1b10a4e87809dc66e1af52f02d69/transformed/exifinterface-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.exifinterface:exifinterface:1.0.0] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/5bcc1b10a4e87809dc66e1af52f02d69/transformed/exifinterface-1.0.0/AndroidManifest.xml:20:5-44
 MERGED from [androidx.arch.core:core-runtime:2.2.0] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/66cd15e3c1d12b98b0f5c4e0be118592/transformed/core-runtime-2.2.0/AndroidManifest.xml:20:5-44
 MERGED from [androidx.arch.core:core-runtime:2.2.0] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/66cd15e3c1d12b98b0f5c4e0be118592/transformed/core-runtime-2.2.0/AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.odml:image:1.0.0-beta1] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/9d4bd7e4b25e55200443123ca7883ee4/transformed/image-1.0.0-beta1/AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.odml:image:1.0.0-beta1] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/9d4bd7e4b25e55200443123ca7883ee4/transformed/image-1.0.0-beta1/AndroidManifest.xml:5:5-44
 	android:targetSdkVersion
 		INJECTED from /home/beabsurdharsh/repos/beacon-attendance/android/app/src/main/AndroidManifest.xml
 	android:minSdkVersion
 		INJECTED from /home/beabsurdharsh/repos/beacon-attendance/android/app/src/main/AndroidManifest.xml
+service#com.google.mlkit.common.internal.MlKitComponentDiscoveryService
+ADDED from [com.google.android.gms:play-services-mlkit-text-recognition-common:19.1.0] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/dceb5ee34badda8920de839f0de36077/transformed/play-services-mlkit-text-recognition-common-19.1.0/AndroidManifest.xml:9:9-15:19
+MERGED from [com.google.mlkit:vision-common:17.3.0] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/a789747590e78a14b0966ee53b13d35f/transformed/vision-common-17.3.0/AndroidManifest.xml:9:9-15:19
+MERGED from [com.google.mlkit:vision-common:17.3.0] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/a789747590e78a14b0966ee53b13d35f/transformed/vision-common-17.3.0/AndroidManifest.xml:9:9-15:19
+MERGED from [com.google.mlkit:common:18.11.0] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/a7f665353d1023ab460addd4a7ad2be8/transformed/common-18.11.0/AndroidManifest.xml:15:9-23:19
+MERGED from [com.google.mlkit:common:18.11.0] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/a7f665353d1023ab460addd4a7ad2be8/transformed/common-18.11.0/AndroidManifest.xml:15:9-23:19
+	android:exported
+		ADDED from [com.google.android.gms:play-services-mlkit-text-recognition-common:19.1.0] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/dceb5ee34badda8920de839f0de36077/transformed/play-services-mlkit-text-recognition-common-19.1.0/AndroidManifest.xml:11:13-37
+	tools:targetApi
+		ADDED from [com.google.mlkit:common:18.11.0] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/a7f665353d1023ab460addd4a7ad2be8/transformed/common-18.11.0/AndroidManifest.xml:19:13-32
+	android:directBootAware
+		ADDED from [com.google.mlkit:common:18.11.0] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/a7f665353d1023ab460addd4a7ad2be8/transformed/common-18.11.0/AndroidManifest.xml:17:13-43
+	android:name
+		ADDED from [com.google.android.gms:play-services-mlkit-text-recognition-common:19.1.0] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/dceb5ee34badda8920de839f0de36077/transformed/play-services-mlkit-text-recognition-common-19.1.0/AndroidManifest.xml:10:13-91
+meta-data#com.google.firebase.components:com.google.mlkit.vision.text.internal.TextRegistrar
+ADDED from [com.google.android.gms:play-services-mlkit-text-recognition-common:19.1.0] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/dceb5ee34badda8920de839f0de36077/transformed/play-services-mlkit-text-recognition-common-19.1.0/AndroidManifest.xml:12:13-14:85
+	android:value
+		ADDED from [com.google.android.gms:play-services-mlkit-text-recognition-common:19.1.0] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/dceb5ee34badda8920de839f0de36077/transformed/play-services-mlkit-text-recognition-common-19.1.0/AndroidManifest.xml:14:17-82
+	android:name
+		ADDED from [com.google.android.gms:play-services-mlkit-text-recognition-common:19.1.0] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/dceb5ee34badda8920de839f0de36077/transformed/play-services-mlkit-text-recognition-common-19.1.0/AndroidManifest.xml:13:17-114
+meta-data#com.google.firebase.components:com.google.mlkit.vision.common.internal.VisionCommonRegistrar
+ADDED from [com.google.mlkit:vision-common:17.3.0] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/a789747590e78a14b0966ee53b13d35f/transformed/vision-common-17.3.0/AndroidManifest.xml:12:13-14:85
+	android:value
+		ADDED from [com.google.mlkit:vision-common:17.3.0] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/a789747590e78a14b0966ee53b13d35f/transformed/vision-common-17.3.0/AndroidManifest.xml:14:17-82
+	android:name
+		ADDED from [com.google.mlkit:vision-common:17.3.0] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/a789747590e78a14b0966ee53b13d35f/transformed/vision-common-17.3.0/AndroidManifest.xml:13:17-124
+provider#com.google.mlkit.common.internal.MlKitInitProvider
+ADDED from [com.google.mlkit:common:18.11.0] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/a7f665353d1023ab460addd4a7ad2be8/transformed/common-18.11.0/AndroidManifest.xml:9:9-13:38
+	android:authorities
+		ADDED from [com.google.mlkit:common:18.11.0] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/a7f665353d1023ab460addd4a7ad2be8/transformed/common-18.11.0/AndroidManifest.xml:11:13-69
+	android:exported
+		ADDED from [com.google.mlkit:common:18.11.0] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/a7f665353d1023ab460addd4a7ad2be8/transformed/common-18.11.0/AndroidManifest.xml:12:13-37
+	android:initOrder
+		ADDED from [com.google.mlkit:common:18.11.0] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/a7f665353d1023ab460addd4a7ad2be8/transformed/common-18.11.0/AndroidManifest.xml:13:13-35
+	android:name
+		ADDED from [com.google.mlkit:common:18.11.0] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/a7f665353d1023ab460addd4a7ad2be8/transformed/common-18.11.0/AndroidManifest.xml:10:13-78
+meta-data#com.google.firebase.components:com.google.mlkit.common.internal.CommonComponentRegistrar
+ADDED from [com.google.mlkit:common:18.11.0] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/a7f665353d1023ab460addd4a7ad2be8/transformed/common-18.11.0/AndroidManifest.xml:20:13-22:85
+	android:value
+		ADDED from [com.google.mlkit:common:18.11.0] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/a7f665353d1023ab460addd4a7ad2be8/transformed/common-18.11.0/AndroidManifest.xml:22:17-82
+	android:name
+		ADDED from [com.google.mlkit:common:18.11.0] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/a7f665353d1023ab460addd4a7ad2be8/transformed/common-18.11.0/AndroidManifest.xml:21:17-120
+activity#com.google.android.gms.common.api.GoogleApiActivity
+ADDED from [com.google.android.gms:play-services-base:18.5.0] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/17f9d8a68e051093ea64cd5dc12fcce6/transformed/play-services-base-18.5.0/AndroidManifest.xml:5:9-173
+	android:exported
+		ADDED from [com.google.android.gms:play-services-base:18.5.0] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/17f9d8a68e051093ea64cd5dc12fcce6/transformed/play-services-base-18.5.0/AndroidManifest.xml:5:146-170
+	android:theme
+		ADDED from [com.google.android.gms:play-services-base:18.5.0] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/17f9d8a68e051093ea64cd5dc12fcce6/transformed/play-services-base-18.5.0/AndroidManifest.xml:5:86-145
+	android:name
+		ADDED from [com.google.android.gms:play-services-base:18.5.0] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/17f9d8a68e051093ea64cd5dc12fcce6/transformed/play-services-base-18.5.0/AndroidManifest.xml:5:19-85
+meta-data#com.google.android.gms.version
+ADDED from [com.google.android.gms:play-services-basement:18.4.0] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/bc4cf4ba7b5696462ca9f37221256ec4/transformed/play-services-basement-18.4.0/AndroidManifest.xml:6:9-122
+	android:value
+		ADDED from [com.google.android.gms:play-services-basement:18.4.0] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/bc4cf4ba7b5696462ca9f37221256ec4/transformed/play-services-basement-18.4.0/AndroidManifest.xml:6:66-119
+	android:name
+		ADDED from [com.google.android.gms:play-services-basement:18.4.0] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/bc4cf4ba7b5696462ca9f37221256ec4/transformed/play-services-basement-18.4.0/AndroidManifest.xml:6:20-65
 provider#androidx.startup.InitializationProvider
 ADDED from [androidx.emoji2:emoji2:1.3.0] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/c6056116ed09ea9ee1796987aa7dbfa9/transformed/emoji2-1.3.0/AndroidManifest.xml:24:9-32:20
 MERGED from [androidx.lifecycle:lifecycle-process:2.8.3] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/160b9e3e80a1b7472999533576a9571d/transformed/lifecycle-process-2.8.3/AndroidManifest.xml:24:9-32:20
@@ -272,6 +469,44 @@ ADDED from [androidx.lifecycle:lifecycle-process:2.8.3] /home/beabsurdharsh/.gra
 		ADDED from [androidx.lifecycle:lifecycle-process:2.8.3] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/160b9e3e80a1b7472999533576a9571d/transformed/lifecycle-process-2.8.3/AndroidManifest.xml:31:17-49
 	android:name
 		ADDED from [androidx.lifecycle:lifecycle-process:2.8.3] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/160b9e3e80a1b7472999533576a9571d/transformed/lifecycle-process-2.8.3/AndroidManifest.xml:30:17-78
+uses-permission#android.permission.ACCESS_NETWORK_STATE
+ADDED from [com.google.android.datatransport:transport-backend-cct:2.3.3] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/190adc40fef60b500e3b95637457ca9b/transformed/transport-backend-cct-2.3.3/AndroidManifest.xml:25:5-79
+MERGED from [com.google.android.datatransport:transport-runtime:2.2.6] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/8c12d4145e808f6f0a30466f9b93b644/transformed/transport-runtime-2.2.6/AndroidManifest.xml:22:5-79
+MERGED from [com.google.android.datatransport:transport-runtime:2.2.6] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/8c12d4145e808f6f0a30466f9b93b644/transformed/transport-runtime-2.2.6/AndroidManifest.xml:22:5-79
+	android:name
+		ADDED from [com.google.android.datatransport:transport-backend-cct:2.3.3] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/190adc40fef60b500e3b95637457ca9b/transformed/transport-backend-cct-2.3.3/AndroidManifest.xml:25:22-76
+uses-permission#android.permission.INTERNET
+ADDED from [com.google.android.datatransport:transport-backend-cct:2.3.3] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/190adc40fef60b500e3b95637457ca9b/transformed/transport-backend-cct-2.3.3/AndroidManifest.xml:26:5-67
+	android:name
+		ADDED from [com.google.android.datatransport:transport-backend-cct:2.3.3] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/190adc40fef60b500e3b95637457ca9b/transformed/transport-backend-cct-2.3.3/AndroidManifest.xml:26:22-64
+service#com.google.android.datatransport.runtime.backends.TransportBackendDiscovery
+ADDED from [com.google.android.datatransport:transport-backend-cct:2.3.3] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/190adc40fef60b500e3b95637457ca9b/transformed/transport-backend-cct-2.3.3/AndroidManifest.xml:29:9-35:19
+MERGED from [com.google.android.datatransport:transport-runtime:2.2.6] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/8c12d4145e808f6f0a30466f9b93b644/transformed/transport-runtime-2.2.6/AndroidManifest.xml:36:9-38:40
+MERGED from [com.google.android.datatransport:transport-runtime:2.2.6] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/8c12d4145e808f6f0a30466f9b93b644/transformed/transport-runtime-2.2.6/AndroidManifest.xml:36:9-38:40
+	android:exported
+		ADDED from [com.google.android.datatransport:transport-backend-cct:2.3.3] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/190adc40fef60b500e3b95637457ca9b/transformed/transport-backend-cct-2.3.3/AndroidManifest.xml:31:13-37
+	android:name
+		ADDED from [com.google.android.datatransport:transport-backend-cct:2.3.3] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/190adc40fef60b500e3b95637457ca9b/transformed/transport-backend-cct-2.3.3/AndroidManifest.xml:30:13-103
+meta-data#backend:com.google.android.datatransport.cct.CctBackendFactory
+ADDED from [com.google.android.datatransport:transport-backend-cct:2.3.3] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/190adc40fef60b500e3b95637457ca9b/transformed/transport-backend-cct-2.3.3/AndroidManifest.xml:32:13-34:39
+	android:value
+		ADDED from [com.google.android.datatransport:transport-backend-cct:2.3.3] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/190adc40fef60b500e3b95637457ca9b/transformed/transport-backend-cct-2.3.3/AndroidManifest.xml:34:17-36
+	android:name
+		ADDED from [com.google.android.datatransport:transport-backend-cct:2.3.3] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/190adc40fef60b500e3b95637457ca9b/transformed/transport-backend-cct-2.3.3/AndroidManifest.xml:33:17-94
+service#com.google.android.datatransport.runtime.scheduling.jobscheduling.JobInfoSchedulerService
+ADDED from [com.google.android.datatransport:transport-runtime:2.2.6] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/8c12d4145e808f6f0a30466f9b93b644/transformed/transport-runtime-2.2.6/AndroidManifest.xml:26:9-30:19
+	android:exported
+		ADDED from [com.google.android.datatransport:transport-runtime:2.2.6] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/8c12d4145e808f6f0a30466f9b93b644/transformed/transport-runtime-2.2.6/AndroidManifest.xml:28:13-37
+	android:permission
+		ADDED from [com.google.android.datatransport:transport-runtime:2.2.6] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/8c12d4145e808f6f0a30466f9b93b644/transformed/transport-runtime-2.2.6/AndroidManifest.xml:29:13-69
+	android:name
+		ADDED from [com.google.android.datatransport:transport-runtime:2.2.6] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/8c12d4145e808f6f0a30466f9b93b644/transformed/transport-runtime-2.2.6/AndroidManifest.xml:27:13-117
+receiver#com.google.android.datatransport.runtime.scheduling.jobscheduling.AlarmManagerSchedulerBroadcastReceiver
+ADDED from [com.google.android.datatransport:transport-runtime:2.2.6] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/8c12d4145e808f6f0a30466f9b93b644/transformed/transport-runtime-2.2.6/AndroidManifest.xml:32:9-34:40
+	android:exported
+		ADDED from [com.google.android.datatransport:transport-runtime:2.2.6] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/8c12d4145e808f6f0a30466f9b93b644/transformed/transport-runtime-2.2.6/AndroidManifest.xml:34:13-37
+	android:name
+		ADDED from [com.google.android.datatransport:transport-runtime:2.2.6] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/8c12d4145e808f6f0a30466f9b93b644/transformed/transport-runtime-2.2.6/AndroidManifest.xml:33:13-132
 meta-data#androidx.profileinstaller.ProfileInstallerInitializer
 ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/beabsurdharsh/.gradle/caches/9.9.3/transforms/fb97754f8a29db9eaf52d41d57a53989/transformed/profileinstaller-1.3.1/AndroidManifest.xml:29:13-31:52
 	android:value

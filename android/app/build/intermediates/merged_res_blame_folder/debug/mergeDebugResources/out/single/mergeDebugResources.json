@@ -1,0 +1,6 @@
+[
+    {
+        "merged": "com.beamsync.attendance.app-debug-50:/xml_file_paths.xml.flat",
+        "source": "com.beamsync.attendance.app-main-52:/xml/file_paths.xml"
+    }
+]

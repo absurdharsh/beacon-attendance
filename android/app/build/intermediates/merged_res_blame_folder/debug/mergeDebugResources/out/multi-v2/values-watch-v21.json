@@ -1,0 +1,20 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.beamsync.attendance.app-mergeDebugResources-48:/values-watch-v21/values-watch-v21.xml",
+            "map": [
+                {
+                    "source": "/home/beabsurdharsh/.gradle/caches/9.9.3/transforms/02df9e7342468d9285700152b97aaae0/transformed/appcompat-1.6.1/res/values-watch-v21/values-watch-v21.xml",
+                    "from": {
+                        "startLines": "2,6,10",
+                        "startColumns": "4,4,4",
+                        "startOffsets": "55,271,499",
+                        "endLines": "5,9,13",
+                        "endColumns": "12,12,12",
+                        "endOffsets": "266,494,724"
+                    }
+                }
+            ]
+        }
+    ]
+}

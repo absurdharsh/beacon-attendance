@@ -2,13 +2,15 @@
 
 use std::fmt;
 
-const TOKEN_VERSION: u8 = 1;
+const TOKEN_VERSION: u8 = 2;
 const MAC_LEN: usize = 8;
+const DEVICE_ID_LEN: usize = 8;
 
 /// Errors returned while encoding, decoding, or verifying an attendance token.
 #[derive(Debug, Clone, PartialEq, Eq)]
 pub enum TokenError {
     FieldTooLong(&'static str),
+    InvalidCharacters(&'static str),
     MalformedPacket,
     UnsupportedVersion(u8),
     InvalidSignature,
@@ -20,6 +22,7 @@ impl fmt::Display for TokenError {
     fn fmt(&self, f: &mut fmt::Formatter<'_>) -> fmt::Result {
         match self {
             Self::FieldTooLong(field) => write!(f, "{field} exceeds maximum length"),
+            Self::InvalidCharacters(field) => write!(f, "{field} contains invalid control characters"),
             Self::MalformedPacket => write!(f, "malformed token packet"),
             Self::UnsupportedVersion(v) => write!(f, "unsupported token version: {v}"),
             Self::InvalidSignature => write!(f, "invalid token signature"),
@@ -37,8 +40,13 @@ pub struct AttendanceToken {
     pub version: u8,
     pub room_id: String,
     pub student_id: String,
+    pub device_id: [u8; DEVICE_ID_LEN],
     pub issued_at_secs: u64,
     pub nonce: u32,
+}
+
+fn has_control_chars(s: &str) -> bool {
+    s.chars().any(char::is_control)
 }
 
 /// Issues and verifies compact HMAC-SHA256-signed attendance tokens.
@@ -50,9 +58,17 @@ impl TokenCodec {
         secret: &[u8],
         room_id: &str,
         student_id: &str,
+        device_id: [u8; DEVICE_ID_LEN],
         issued_at_secs: u64,
         nonce: u32,
     ) -> Result<Vec<u8>, TokenError> {
+        if has_control_chars(room_id) {
+            return Err(TokenError::InvalidCharacters("room_id"));
+        }
+        if has_control_chars(student_id) {
+            return Err(TokenError::InvalidCharacters("student_id"));
+        }
+
         let room_bytes = room_id.as_bytes();
         let student_bytes = student_id.as_bytes();
         if room_bytes.is_empty() || room_bytes.len() > u8::MAX as usize {
@@ -62,12 +78,15 @@ impl TokenCodec {
             return Err(TokenError::FieldTooLong("student_id"));
         }
 
-        let mut payload = Vec::with_capacity(1 + 1 + room_bytes.len() + 1 + student_bytes.len() + 8 + 4 + MAC_LEN);
+        let mut payload = Vec::with_capacity(
+            1 + 1 + room_bytes.len() + 1 + student_bytes.len() + DEVICE_ID_LEN + 8 + 4 + MAC_LEN,
+        );
         payload.push(TOKEN_VERSION);
         payload.push(room_bytes.len() as u8);
         payload.extend_from_slice(room_bytes);
         payload.push(student_bytes.len() as u8);
         payload.extend_from_slice(student_bytes);
+        payload.extend_from_slice(&device_id);
         payload.extend_from_slice(&issued_at_secs.to_be_bytes());
         payload.extend_from_slice(&nonce.to_be_bytes());
 
@@ -84,7 +103,7 @@ impl TokenCodec {
         now_secs: u64,
         max_age_secs: u64,
     ) -> Result<AttendanceToken, TokenError> {
-        if bytes.len() < 1 + 1 + 1 + 8 + 4 + MAC_LEN {
+        if bytes.len() < 1 + 1 + 1 + DEVICE_ID_LEN + 8 + 4 + MAC_LEN {
             return Err(TokenError::MalformedPacket);
         }
 
@@ -110,9 +129,14 @@ impl TokenCodec {
         let student_slice = body.get(cursor..cursor + student_len).ok_or(TokenError::MalformedPacket)?;
         cursor += student_len;
 
-        if cursor + 12 != body.len() {
+        if cursor + DEVICE_ID_LEN + 12 != body.len() {
             return Err(TokenError::MalformedPacket);
         }
+
+        let device_id: [u8; DEVICE_ID_LEN] = body[cursor..cursor + DEVICE_ID_LEN]
+            .try_into()
+            .map_err(|_| TokenError::MalformedPacket)?;
+        cursor += DEVICE_ID_LEN;
 
         let issued_at_secs = u64::from_be_bytes(
             body[cursor..cursor + 8]
@@ -132,6 +156,13 @@ impl TokenCodec {
             .map_err(|_| TokenError::MalformedPacket)?
             .to_owned();
 
+        if room_id.is_empty() || has_control_chars(&room_id) {
+            return Err(TokenError::InvalidCharacters("room_id"));
+        }
+        if student_id.is_empty() || has_control_chars(&student_id) {
+            return Err(TokenError::InvalidCharacters("student_id"));
+        }
+
         if room_id != expected_room {
             return Err(TokenError::RoomMismatch);
         }
@@ -147,6 +178,7 @@ impl TokenCodec {
             version,
             room_id,
             student_id,
+            device_id,
             issued_at_secs,
             nonce,
         })
@@ -285,11 +317,14 @@ mod tests {
     #[test]
     fn issue_and_verify_roundtrip() {
         let secret = b"class-secret-key";
-        let packet = TokenCodec::issue(secret, "CS101", "stu-42", 1_000, 77).unwrap();
+        let device_id = [1, 2, 3, 4, 5, 6, 7, 8];
+        let packet = TokenCodec::issue(secret, "CS101", "stu-42", device_id, 1_000, 77).unwrap();
         let decoded = TokenCodec::verify(secret, "CS101", &packet, 1_005, 60).unwrap();
 
+        assert_eq!(decoded.version, TOKEN_VERSION);
         assert_eq!(decoded.room_id, "CS101");
         assert_eq!(decoded.student_id, "stu-42");
+        assert_eq!(decoded.device_id, device_id);
         assert_eq!(decoded.issued_at_secs, 1_000);
         assert_eq!(decoded.nonce, 77);
     }
@@ -297,14 +332,15 @@ mod tests {
     #[test]
     fn rejects_tampered_or_expired_tokens() {
         let secret = b"class-secret-key";
-        let mut packet = TokenCodec::issue(secret, "CS101", "stu-42", 1_000, 1).unwrap();
+        let device_id = [9, 8, 7, 6, 5, 4, 3, 2];
+        let mut packet = TokenCodec::issue(secret, "CS101", "stu-42", device_id, 1_000, 1).unwrap();
         packet[4] ^= 0xff;
         assert_eq!(
             TokenCodec::verify(secret, "CS101", &packet, 1_005, 60),
             Err(TokenError::InvalidSignature)
         );
 
-        let valid = TokenCodec::issue(secret, "CS101", "stu-42", 1_000, 1).unwrap();
+        let valid = TokenCodec::issue(secret, "CS101", "stu-42", device_id, 1_000, 1).unwrap();
         assert_eq!(
             TokenCodec::verify(secret, "CS101", &valid, 1_100, 60),
             Err(TokenError::Expired)
@@ -313,5 +349,21 @@ mod tests {
             TokenCodec::verify(secret, "OTHER", &valid, 1_005, 60),
             Err(TokenError::RoomMismatch)
         );
+    }
+
+    #[test]
+    fn rejects_control_characters_in_room_and_student_id() {
+        let secret = b"class-secret-key";
+        let device_id = [0u8; 8];
+        for bad in ["CS\t101", "CS\n101", "CS\r101"] {
+            assert_eq!(
+                TokenCodec::issue(secret, bad, "stu-1", device_id, 1_000, 1),
+                Err(TokenError::InvalidCharacters("room_id"))
+            );
+            assert_eq!(
+                TokenCodec::issue(secret, "CS101", bad, device_id, 1_000, 1),
+                Err(TokenError::InvalidCharacters("student_id"))
+            );
+        }
     }
 }

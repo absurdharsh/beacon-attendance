@@ -105,6 +105,7 @@ pub unsafe extern "C" fn Java_com_beamsync_attendance_bridge_BeamSyncNative_nati
     secret: JByteArray,
     room_id: JString,
     student_id: JString,
+    device_id: JByteArray,
     issued_at_secs: JLong,
     nonce: JInt,
 ) -> JByteArray {
@@ -115,8 +116,19 @@ pub unsafe extern "C" fn Java_com_beamsync_attendance_bridge_BeamSyncNative_nati
     let Some(student) = jstring_to_string(env, student_id) else {
         return ptr::null_mut();
     };
+    let device_bytes = jbytearray_to_vec(env, device_id);
+    let Ok(device_id_arr): Result<[u8; 8], _> = device_bytes.try_into() else {
+        return ptr::null_mut();
+    };
 
-    match TokenCodec::issue(&secret_bytes, &room, &student, issued_at_secs.max(0) as u64, nonce as u32) {
+    match TokenCodec::issue(
+        &secret_bytes,
+        &room,
+        &student,
+        device_id_arr,
+        issued_at_secs.max(0) as u64,
+        nonce as u32,
+    ) {
         Ok(bytes) => slice_to_jbytearray(env, &bytes),
         Err(_) => ptr::null_mut(),
     }
@@ -169,6 +181,12 @@ pub unsafe extern "C" fn Java_com_beamsync_attendance_bridge_BeamSyncNative_nati
         }
         Ok(CheckInResult::OutOfRange { student_id, rssi_dbm }) => {
             format!("IGNORED|OUT_OF_RANGE|{student_id}|{rssi_dbm}")
+        }
+        Ok(CheckInResult::DeviceConflict {
+            student_id,
+            bound_student_id,
+        }) => {
+            format!("ERR|DEVICE_CONFLICT|{student_id}|{bound_student_id}")
         }
         Err(err) => format!("ERR|{err}"),
     };

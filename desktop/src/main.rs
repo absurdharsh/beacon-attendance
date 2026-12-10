@@ -103,6 +103,14 @@ fn run_teacher(args: &[String]) -> Result<(), String> {
             Ok(CheckInResult::OutOfRange { student_id, rssi_dbm }) => {
                 println!("[IGNORED]  {student_id} out of range ({rssi_dbm} dBm)");
             }
+            Ok(CheckInResult::DeviceConflict {
+                student_id,
+                bound_student_id,
+            }) => {
+                eprintln!(
+                    "[CONFLICT] rejected '{student_id}' from {peer}: device already bound to '{bound_student_id}'"
+                );
+            }
             Err(err) => {
                 eprintln!("[REJECTED] packet from {peer}: {err}");
             }
@@ -128,7 +136,8 @@ fn run_student(args: &[String]) -> Result<(), String> {
 
     let now = now_secs();
     let nonce = (now & 0xffff_ffff) as u32;
-    let packet = TokenCodec::issue(secret.as_bytes(), &room_id, &student_id, now, nonce)
+    let device_id = ble::desktop_device_id();
+    let packet = TokenCodec::issue(secret.as_bytes(), &room_id, &student_id, device_id, now, nonce)
         .map_err(|e| format!("token error: {e}"))?;
 
     let socket = UdpSocket::bind("0.0.0.0:0").map_err(|e| format!("socket error: {e}"))?;
